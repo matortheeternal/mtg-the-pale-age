@@ -62,5 +62,7 @@ front:
   otherFrameOptions:
     avoidCoveringDevoid: true
 notes: ""
-tags: []
+tags:
+  - removal-destroy
+  - removal-creature
 sequence: 359

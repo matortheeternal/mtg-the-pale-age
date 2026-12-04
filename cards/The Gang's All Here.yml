@@ -61,5 +61,12 @@ front:
   maxFontSize: ""
   centerText: never
 notes: ""
-tags: []
+tags:
+  - combat-trick
+  - overrun
+  - gives-trample
+  - power-boost-to-all
 sequence: 329
+inheritedTags:
+  - gives-trample
+  - power-boost-to-all

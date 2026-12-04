@@ -58,5 +58,8 @@ front:
   otherFrameOptions:
     avoidCoveringDevoid: true
 notes: ""
-tags: []
+tags:
+  - activated-ability
+  - repeatable-crime
+  - tapper-creature
 sequence: 301

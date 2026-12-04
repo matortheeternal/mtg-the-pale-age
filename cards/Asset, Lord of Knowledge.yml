@@ -77,4 +77,11 @@ tags:
   - synergy-noncreature
   - mana-sink
   - bottomless-mana-sink
+  - pure-draw
+  - triggered-ability
+  - protects-self
+  - cast-trigger-you
+  - cantrip
 sequence: 29
+inheritedTags:
+  - pure-draw

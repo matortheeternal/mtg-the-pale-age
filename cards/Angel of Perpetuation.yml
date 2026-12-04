@@ -6,10 +6,12 @@ front:
       sources:
         normal: true
   colorOverride: []
+  faceSymbol: null
   name: Angel of Perpetuation
   manaCost:
     __type: ManaCost
     symbols: WWW
+  alias: null
   artImage:
     __type: image
     width: 1920
@@ -20,19 +22,6 @@ front:
     yOffset: 0
   superType: Creature
   subType: Angel
-  flagLeft: ""
-  flagRight: ""
-  power: "4"
-  toughness: "4"
-  showPT: true
-  rarity: mythic
-  illustrator: A. Shipwright
-  autoCollectorNumber: MW01
-  collectorNumber: ""
-  setCode: ""
-  language: ""
-  legalText: ""
-  showFooterOverrides: false
   rulesText: >
     Devoid (This card has no color.)
 
@@ -47,10 +36,20 @@ front:
     Whenever a creature becomes tapped, put a time counter on ~. Then, if ~ has
     20 or more time counters on it, you win the game.
   flavorText: null
-  chopTop: ""
-  chopBottom: ""
-  maxFontSize: "15"
-  centerText: never
+  watermark: null
+  flagLeft: ""
+  flagRight: ""
+  power: "4"
+  toughness: "4"
+  showPT: true
+  rarity: mythic
+  illustrator: A. Shipwright
+  autoCollectorNumber: MW01
+  collectorNumber: ""
+  setCode: ""
+  language: ""
+  legalText: ""
+  showFooterOverrides: false
   frame: devoid
   artSize: auto
   crownStyle: auto
@@ -66,6 +65,22 @@ front:
   meldStyle: none
   otherFrameOptions:
     avoidCoveringDevoid: true
+  borderColor: null
+  symbolOrder: standard
+  chopTop: ""
+  chopBottom: ""
+  maxFontSize: "15"
+  centerText: never
+  citationStyle: italic
+  commonSymbolStyle: standard
 notes: ""
-tags: []
+tags:
+  - triggered-ability
+  - activated-ability
+  - evasion
+  - repeatable-creature-tokens
+  - alternate-win-condition
 sequence: 23
+ignoredInspections:
+  - '["keyword-devoid","front","rulesText",["Devoid (This card has no
+    color.)",0,6,0,1]]'

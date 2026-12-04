@@ -70,4 +70,11 @@ tags:
   - repeatable-draw
   - life-for-cards
   - evasion
+  - pure-draw
+  - draw
+  - life-payment
+  - alternate-win-condition
 sequence: 22
+inheritedTags:
+  - pure-draw
+  - draw

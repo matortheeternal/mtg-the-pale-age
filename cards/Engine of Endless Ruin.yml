@@ -66,4 +66,12 @@ tags:
   - recursion
   - recursion-land
   - activated-ability
+  - free-discard-outlet
+  - regrowth-land
+  - repeatable-recursion
+  - discard-outlet
+  - regrowth
 sequence: 107
+inheritedTags:
+  - discard-outlet
+  - regrowth

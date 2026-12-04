@@ -70,4 +70,14 @@ tags:
   - removal-creature
   - removal
   - power-matters
+  - spot-removal
+  - additional-cost
+  - sacrifice-outlet-creature
+  - one-sided-fight
+  - sacrifice-outlet-token
+  - burn-creature
+  - scales-with-power
 sequence: 88
+inheritedTags:
+  - burn-creature
+  - scales-with-power

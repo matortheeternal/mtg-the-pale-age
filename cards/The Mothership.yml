@@ -70,4 +70,12 @@ front:
 notes: ""
 tags:
   - multiple-bodies
+  - evasion
+  - attacking-matters-self
+  - attack-trigger
+  - repeatable-creature-tokens
+  - repeatable-artifact-tokens
+  - triggered-ability
 sequence: 333
+inheritedTags:
+  - triggered-ability

@@ -1,5 +1,5 @@
 front:
-  template: magic/M15/Saga
+  template: auto
   colors:
     - char: r
       name: red
@@ -50,6 +50,10 @@ front:
   ubStyle: auto
   hybridStyle: []
   hybridBlendStyle: grey
+  faceSymbol: null
+  symbolOrder: standard
+  citationStyle: italic
+  commonSymbolStyle: standard
 notes: ""
 tags:
   - removal
@@ -59,4 +63,15 @@ tags:
   - burn-creature
   - discard-outlet
   - sacrifice-outlet
+  - spot-removal
+  - burn-any
+  - sacrifice-outlet-artifact
+  - sacrifice-outlet-creature
+  - burn-planeswalker
+  - burn-player
+  - removal-planeswalker
 sequence: 170
+inheritedTags:
+  - burn-planeswalker
+  - burn-player
+  - removal-planeswalker

@@ -64,5 +64,7 @@ front:
   otherFrameOptions:
     avoidCoveringDevoid: true
 notes: ""
-tags: []
+tags:
+  - triggered-ability
+  - activated-ability
 sequence: 27

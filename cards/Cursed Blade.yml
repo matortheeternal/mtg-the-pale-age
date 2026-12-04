@@ -70,5 +70,6 @@ tags:
   - triggered-ability
   - life-payment
   - removal-destroy
+  - spot-removal
 oldBaseName: Unholy Blade
 sequence: 80

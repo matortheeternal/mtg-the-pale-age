@@ -66,5 +66,9 @@ front:
   maxFontSize: ""
   centerText: never
 notes: ""
-tags: []
+tags:
+  - alternative-cost
+  - evasion
+  - life-loss-matters
+  - french-vanilla
 sequence: 294

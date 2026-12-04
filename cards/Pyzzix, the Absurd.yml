@@ -68,5 +68,12 @@ front:
   otherFrameOptions:
     avoidCoveringDevoid: true
 notes: ""
-tags: []
+tags:
+  - evasion
+  - attacking-matters-self
+  - attack-trigger
+  - protects-self
+  - triggered-ability
 sequence: 264
+inheritedTags:
+  - triggered-ability

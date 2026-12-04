@@ -67,4 +67,12 @@ tags:
   - recursion
   - gives-lifelink
   - keyword-counter
+  - lifegain
+  - activate-from-hand
+  - reanimate-creature
+  - draw
+  - activated-ability
 sequence: 341
+inheritedTags:
+  - lifegain
+  - activated-ability

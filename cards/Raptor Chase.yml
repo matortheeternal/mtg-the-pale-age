@@ -66,4 +66,9 @@ notes: ""
 tags:
   - castable-from-graveyard
   - gives-pp-counters
+  - castable-from-nonhand
+  - alternative-cost
+  - exile-self
 sequence: 268
+inheritedTags:
+  - castable-from-nonhand

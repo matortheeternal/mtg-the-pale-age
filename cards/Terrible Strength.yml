@@ -63,6 +63,9 @@ front:
   maxFontSize: ""
   centerText: never
 notes: ""
-tags: []
+tags:
+  - combat-trick
+  - gives-trample
+  - enlarge
 oldBaseName: Squeeze
 sequence: 323

@@ -46,5 +46,6 @@ front:
   centerText: never
   citationStyle: italic
 notes: ""
-tags: []
+tags:
+  - french-vanilla
 sequence: 77

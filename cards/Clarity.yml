@@ -75,4 +75,10 @@ tags:
   - death-trigger
   - death-trigger-self
   - untracked-indefinite-effect
+  - activated-ability
+  - pure-draw
+  - color-change
+  - repeatable-pure-draw
 sequence: 65
+keywords:
+  - curious

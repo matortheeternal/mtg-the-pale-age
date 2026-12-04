@@ -66,4 +66,12 @@ tags:
   - symmetrical
   - multiple-bodies
   - donate-token
+  - triggered-ability
+  - alternative-cost
+  - exile-self
+  - life-payment
+  - castable-from-graveyard
+  - castable-from-nonhand
 sequence: 307
+inheritedTags:
+  - castable-from-nonhand

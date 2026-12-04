@@ -64,4 +64,12 @@ notes: ""
 tags:
   - mill
   - mill-self
+  - triggered-ability
+  - leaves-trigger-self
+  - loot
+  - discard-outlet
+  - draw
 sequence: 97
+inheritedTags:
+  - discard-outlet
+  - draw

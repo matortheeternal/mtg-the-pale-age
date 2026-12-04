@@ -65,5 +65,15 @@ front:
   centerText: never
   citationStyle: italic
 notes: ""
-tags: []
+tags:
+  - triggered-ability
+  - activated-ability
+  - repeatable-pp-counters
+  - gives-pp-counters
+  - gains-pp-counters
+  - multiple-targets
+  - fog
+  - damage-prevention
 sequence: 193
+inheritedTags:
+  - damage-prevention

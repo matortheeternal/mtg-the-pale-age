@@ -68,4 +68,13 @@ tags:
   - life-loss-matters
   - triggered-ability
   - cheaper-than-mv
+  - cheat-death
+  - alternative-cost
+  - death-trigger-self
+  - intervening-if-clause
+  - french-vanilla
+  - death-trigger
 sequence: 291
+inheritedTags:
+  - cheat-death
+  - death-trigger

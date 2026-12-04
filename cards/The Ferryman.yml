@@ -66,4 +66,8 @@ tags:
   - repeatable-creature-tokens
   - opponent-loses-life
   - synergy-sacrifice
+  - triggered-ability
+  - life-payment
 sequence: 328
+inheritedTags:
+  - triggered-ability

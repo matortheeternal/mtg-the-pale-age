@@ -68,4 +68,8 @@ tags:
   - move-counters
   - flying-counter
   - evasion
+  - activated-ability
+  - triggered-ability
 sequence: 141
+keywords:
+  - transfuse

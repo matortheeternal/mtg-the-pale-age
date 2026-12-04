@@ -67,4 +67,6 @@ tags:
   - removal-artifact
   - potentially-free
   - cheaper-than-mv
+  - triggered-ability
+  - spot-removal
 sequence: 275

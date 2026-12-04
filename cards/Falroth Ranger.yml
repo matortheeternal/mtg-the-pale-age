@@ -60,5 +60,7 @@ front:
   maxFontSize: ""
   centerText: never
 notes: ""
-tags: []
+tags:
+  - triggered-ability
+  - enters-in-company
 sequence: 120

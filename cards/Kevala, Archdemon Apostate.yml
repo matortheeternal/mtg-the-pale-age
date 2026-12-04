@@ -72,5 +72,17 @@ front:
   centerText: never
   citationStyle: italic
 notes: ""
-tags: []
+tags:
+  - opponent-loses-life
+  - death-trigger-self
+  - intervening-if-clause
+  - cheat-death-self
+  - lifelink-counter
+  - death-trigger
+  - triggered-ability
+  - cheat-death
 sequence: 187
+inheritedTags:
+  - death-trigger
+  - triggered-ability
+  - cheat-death

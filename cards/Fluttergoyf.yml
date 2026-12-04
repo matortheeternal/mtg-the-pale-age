@@ -67,5 +67,8 @@ front:
   otherFrameOptions:
     avoidCoveringDevoid: true
 notes: ""
-tags: []
+tags:
+  - evasion
+  - cda-power
+  - cda-toughness
 sequence: 130

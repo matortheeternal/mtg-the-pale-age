@@ -41,5 +41,7 @@ front:
   centerText: never
   citationStyle: italic
 notes: ""
-tags: []
+tags:
+  - triggered-ability
+  - lifegain
 sequence: 217

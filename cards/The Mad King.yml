@@ -72,4 +72,10 @@ tags:
   - impulsive-draw
   - gives-castable-from-exile
   - card-advantage
+  - alternative-cost
+  - attacking-matters-self
+  - attack-trigger
+  - triggered-ability
 sequence: 332
+inheritedTags:
+  - triggered-ability

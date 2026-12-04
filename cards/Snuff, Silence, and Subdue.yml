@@ -71,5 +71,14 @@ front:
   otherFrameOptions:
     avoidCoveringDevoid: true
 notes: ""
-tags: []
+tags:
+  - spot-removal
+  - additional-cost
+  - modal
+  - more-expensive-than-mv
+  - removal-toughness
+  - counterspell
+  - removal-creature
 sequence: 298
+inheritedTags:
+  - removal-creature

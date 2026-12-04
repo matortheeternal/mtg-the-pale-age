@@ -62,5 +62,7 @@ front:
   maxFontSize: ""
   centerText: never
 notes: ""
-tags: []
+tags:
+  - lifegain
+  - creature-count-matters
 sequence: 247

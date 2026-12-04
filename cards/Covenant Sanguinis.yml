@@ -71,4 +71,10 @@ tags:
   - force-draw
   - opponent-loses-life
   - life-payment
+  - castable-from-nonhand
+  - alternative-cost
+  - pure-draw
+  - exile-self
 sequence: 78
+inheritedTags:
+  - castable-from-nonhand

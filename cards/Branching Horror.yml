@@ -67,5 +67,11 @@ front:
   centerText: never
   citationStyle: italic
 notes: ""
-tags: []
+tags:
+  - attacking-matters-self
+  - attack-trigger
+  - repeatable-creature-tokens
+  - triggered-ability
 sequence: 47
+inheritedTags:
+  - triggered-ability

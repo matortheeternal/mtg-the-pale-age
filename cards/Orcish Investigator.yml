@@ -69,4 +69,11 @@ tags:
   - hand-neutral
   - triggered-ability
   - synergy-sacrifice
+  - removal-planeswalker
+  - pure-draw
+  - pinger
+  - draw
 sequence: 239
+inheritedTags:
+  - removal-planeswalker
+  - draw

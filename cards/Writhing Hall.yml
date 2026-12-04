@@ -60,5 +60,9 @@ front:
   otherFrameOptions:
     avoidCoveringDevoid: true
 notes: ""
-tags: []
+tags:
+  - activated-ability
+  - sacrifice-self
+  - opponent-loses-life
+  - group-slug
 sequence: 384

@@ -61,5 +61,13 @@ front:
   maxFontSize: ""
   centerText: never
 notes: ""
-tags: []
+tags:
+  - leaves-body-behind
+  - death-trigger-self
+  - death-trigger
+  - triggered-ability
 sequence: 162
+inheritedTags:
+  - death-trigger-self
+  - death-trigger
+  - triggered-ability

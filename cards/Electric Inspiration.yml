@@ -70,5 +70,17 @@ front:
   otherFrameOptions:
     avoidCoveringDevoid: true
 notes: ""
-tags: []
+tags:
+  - spot-removal
+  - removal-destroy
+  - additional-cost
+  - modal
+  - more-expensive-than-mv
+  - loot
+  - removal-artifact
+  - discard-outlet
+  - draw
 sequence: 102
+inheritedTags:
+  - discard-outlet
+  - draw

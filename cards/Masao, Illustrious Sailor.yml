@@ -70,4 +70,8 @@ tags:
   - hate-target
   - toll
   - draw
+  - pure-draw
+  - triggered-ability
 sequence: 208
+inheritedTags:
+  - pure-draw

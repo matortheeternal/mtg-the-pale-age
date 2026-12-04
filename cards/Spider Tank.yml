@@ -73,4 +73,9 @@ tags:
   - burn
   - burn-creature
   - virtual-french-vanilla
+  - scales-with-power
+  - triggered-ability
+  - activated-ability
 sequence: 305
+inheritedTags:
+  - scales-with-power

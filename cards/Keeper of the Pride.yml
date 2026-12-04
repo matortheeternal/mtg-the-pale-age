@@ -65,5 +65,11 @@ front:
   maxFontSize: ""
   centerText: never
 notes: ""
-tags: []
+tags:
+  - triggered-ability
+  - activated-ability
+  - repeatable-creature-tokens
+  - power-boost-to-all
+  - mana-sink
+  - toughness-boost-to-all
 sequence: 186

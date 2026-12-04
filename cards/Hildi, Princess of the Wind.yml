@@ -68,5 +68,8 @@ front:
   maxFontSize: ""
   centerText: never
 notes: ""
-tags: []
+tags:
+  - triggered-ability
+  - repeatable-creature-tokens
+  - flying-counter
 sequence: 166

@@ -68,5 +68,15 @@ front:
   otherFrameOptions:
     avoidCoveringDevoid: true
 notes: ""
-tags: []
+tags:
+  - evasion
+  - repeatable-lifegain
+  - death-trigger
+  - drain-life
+  - burn-player
+  - lifegain
+  - triggered-ability
 sequence: 385
+inheritedTags:
+  - lifegain
+  - triggered-ability

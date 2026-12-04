@@ -68,5 +68,18 @@ front:
   maxFontSize: ""
   centerText: never
 notes: ""
-tags: []
+tags:
+  - triggered-ability
+  - evasion
+  - repeatable-lifegain
+  - discount-self
+  - reanimate-creature
+  - low-mana-value-matters
+  - lifegain
+  - cheaper-than-mv
+  - mana-value-matters
 sequence: 231
+inheritedTags:
+  - lifegain
+  - cheaper-than-mv
+  - mana-value-matters

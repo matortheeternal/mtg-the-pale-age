@@ -68,5 +68,7 @@ front:
   maxFontSize: ""
   centerText: never
 notes: ""
-tags: []
+tags:
+  - triggered-ability
+  - gives-protection
 sequence: 263

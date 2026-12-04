@@ -58,5 +58,8 @@ front:
   otherFrameOptions:
     avoidCoveringDevoid: true
 notes: ""
-tags: []
+tags:
+  - triggered-ability
+  - activated-ability
+  - opponent-loses-life
 sequence: 256

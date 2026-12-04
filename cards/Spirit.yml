@@ -41,5 +41,13 @@ front:
   centerText: never
   citationStyle: italic
 notes: ""
-tags: []
+tags:
+  - death-trigger-self
+  - intervening-if-clause
+  - life-payment
+  - death-trigger
+  - triggered-ability
 sequence: 308
+inheritedTags:
+  - death-trigger
+  - triggered-ability

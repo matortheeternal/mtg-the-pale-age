@@ -68,6 +68,28 @@ front:
   otherFrameOptions:
     avoidCoveringDevoid: true
 notes: ""
-tags: []
+tags:
+  - activated-ability
+  - alternative-cost
+  - repeatable-pp-counters
+  - gains-pp-counters
+  - life-loss-matters
+  - repeatable-removal
+  - death-trigger
+  - sweeper
+  - burn-creature
+  - pinger
+  - burn-player-each
+  - triggered-ability
+  - removal-creature
+  - burn-player
+  - burn-you
+  - group-slug
 oldBaseName: Gg'kah, The Calamity
 sequence: 140
+inheritedTags:
+  - triggered-ability
+  - removal-creature
+  - burn-player
+  - burn-you
+  - group-slug

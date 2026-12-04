@@ -66,4 +66,9 @@ tags:
   - recursion
   - ramp
   - land-ramp
+  - mill-self
+  - regrowth-permanent
+  - regrowth
 sequence: 12
+inheritedTags:
+  - regrowth

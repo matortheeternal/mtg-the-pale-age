@@ -65,4 +65,7 @@ tags:
   - freeze
   - freeze-creature
   - move-counters
+  - triggered-ability
 sequence: 103
+keywords:
+  - transfuse

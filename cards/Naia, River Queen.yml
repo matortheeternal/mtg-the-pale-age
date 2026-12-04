@@ -84,4 +84,12 @@ tags:
   - gives-flying
   - gives-curious
   - gives-pp-counters
+  - evasion
+  - attacking-matters-self
+  - move-counters
 sequence: 226
+inheritedTags:
+  - evasion
+keywords:
+  - devoid
+  - transfuse

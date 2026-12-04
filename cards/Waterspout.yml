@@ -68,4 +68,12 @@ tags:
   - removal-artifact
   - removal-creature
   - removal-enchantment
+  - removal-planeswalker
+  - spot-removal
+  - activate-from-hand
+  - removal-tuck
+  - activated-ability
 sequence: 376
+inheritedTags:
+  - removal-planeswalker
+  - activated-ability

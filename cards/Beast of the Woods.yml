@@ -65,5 +65,14 @@ front:
   otherFrameOptions:
     avoidCoveringDevoid: true
 notes: ""
-tags: []
+tags:
+  - activated-ability
+  - gains-pp-counters
+  - remove-counters
+  - mana-dork
+  - mana-producer
+  - ramp
 sequence: 37
+inheritedTags:
+  - mana-producer
+  - ramp

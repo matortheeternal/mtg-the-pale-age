@@ -67,4 +67,10 @@ notes: ""
 tags:
   - sacrifice-outlet
   - sacrifice-outlet-land
+  - attacking-matters-self
+  - attack-trigger
+  - sacrifice-outlet-artifact
+  - triggered-ability
 sequence: 220
+inheritedTags:
+  - triggered-ability

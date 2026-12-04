@@ -59,5 +59,10 @@ front:
   maxFontSize: ""
   centerText: never
 notes: ""
-tags: []
+tags:
+  - activated-ability
+  - spot-removal
+  - removal-destroy
+  - sacrifice-self
+  - removal-land
 sequence: 129

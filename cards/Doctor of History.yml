@@ -68,5 +68,12 @@ front:
   otherFrameOptions:
     avoidCoveringDevoid: true
 notes: ""
-tags: []
+tags:
+  - activated-ability
+  - evasion
+  - repeatable-lifegain
+  - cda-toughness
+  - lifegain
 sequence: 95
+inheritedTags:
+  - lifegain

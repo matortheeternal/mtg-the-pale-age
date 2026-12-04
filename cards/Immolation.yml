@@ -65,5 +65,21 @@ front:
   otherFrameOptions:
     avoidCoveringDevoid: true
 notes: ""
-tags: []
+tags:
+  - additional-cost
+  - modal
+  - more-expensive-than-mv
+  - gives-haste
+  - sweeper
+  - burn-creature
+  - burn-player-each
+  - removal-creature
+  - burn-player
+  - burn-you
+  - group-slug
 sequence: 176
+inheritedTags:
+  - removal-creature
+  - burn-player
+  - burn-you
+  - group-slug

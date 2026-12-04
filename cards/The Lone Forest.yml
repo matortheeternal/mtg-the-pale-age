@@ -65,4 +65,10 @@ tags:
   - ramp
   - land-ramp
   - repeatable-token-generator
+  - death-trigger-self
+  - death-trigger
+  - triggered-ability
 sequence: 331
+inheritedTags:
+  - death-trigger
+  - triggered-ability

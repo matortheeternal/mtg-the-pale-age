@@ -67,5 +67,8 @@ front:
   maxFontSize: ""
   centerText: never
 notes: ""
-tags: []
+tags:
+  - evasion
+  - gives-pp-counters
+  - gives-menace
 sequence: 357

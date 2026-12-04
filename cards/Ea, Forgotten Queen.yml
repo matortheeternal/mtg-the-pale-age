@@ -64,5 +64,20 @@ front:
   otherFrameOptions:
     avoidCoveringDevoid: true
 notes: ""
-tags: []
+tags:
+  - activated-ability
+  - repeatable-pure-draw
+  - burst-draw
+  - color-change
+  - mana-dork
+  - shapechange
+  - pure-draw
+  - draw
+  - mana-producer
+  - ramp
 sequence: 98
+inheritedTags:
+  - pure-draw
+  - draw
+  - mana-producer
+  - ramp

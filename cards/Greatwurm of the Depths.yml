@@ -69,4 +69,8 @@ tags:
   - sacrifice-outlet-creature
   - sacrifice-outlet-token
   - gains-pp-counters
+  - activated-ability
+  - protects-self
 sequence: 156
+inheritedTags:
+  - activated-ability

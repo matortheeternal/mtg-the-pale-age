@@ -67,5 +67,14 @@ front:
   otherFrameOptions:
     avoidCoveringDevoid: true
 notes: ""
-tags: []
+tags:
+  - attacking-matters-self
+  - attack-trigger
+  - discount-self
+  - gives-trample
+  - triggered-ability
+  - cheaper-than-mv
 sequence: 161
+inheritedTags:
+  - triggered-ability
+  - cheaper-than-mv

@@ -64,4 +64,10 @@ tags:
   - bounce-creature
   - mill
   - mill-each
+  - mill-opponent
+  - mill-self
+  - removal-creature
 sequence: 164
+inheritedTags:
+  - mill-opponent
+  - mill-self

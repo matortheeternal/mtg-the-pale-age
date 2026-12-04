@@ -69,5 +69,26 @@ front:
   otherFrameOptions:
     avoidCoveringDevoid: true
 notes: ""
-tags: []
+tags:
+  - triggered-ability
+  - spot-removal
+  - burn-any
+  - lifegain
+  - burn-creature
+  - burn-planeswalker
+  - burn-player
+  - removal-creature
+  - removal-planeswalker
+  - activated-ability
 sequence: 339
+inheritedTags:
+  - burn-creature
+  - burn-planeswalker
+  - burn-player
+  - removal-creature
+  - removal-planeswalker
+keywords:
+  - double strike
+  - legendary crew
+  - lifelink
+  - vigilance

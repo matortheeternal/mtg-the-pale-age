@@ -1,5 +1,5 @@
 front:
-  template: magic/M15/Saga
+  template: auto
   colors:
     - char: u
       name: blue
@@ -57,6 +57,11 @@ front:
   chopBottom: ""
   maxFontSize: ""
   centerText: never
+  symbolOrder: standard
+  citationStyle: italic
+  commonSymbolStyle: standard
 notes: ""
-tags: []
+tags:
+  - rescue-creature
+  - tutor-to-hand
 sequence: 335

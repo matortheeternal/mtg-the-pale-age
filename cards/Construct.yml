@@ -41,5 +41,7 @@ front:
   centerText: never
   citationStyle: italic
 notes: ""
-tags: []
+tags:
+  - evasion
+  - french-vanilla
 sequence: 76

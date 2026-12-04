@@ -69,4 +69,10 @@ tags:
   - ramp
   - repeatable-pp-counters
   - activated-ability
+  - triggered-ability
+  - remove-counters
+  - mana-rock
+  - mana-producer
 sequence: 31
+inheritedTags:
+  - mana-producer

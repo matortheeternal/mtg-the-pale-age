@@ -68,4 +68,17 @@ tags:
   - pinger
   - removal-creature
   - removal-burn
+  - burn-creature
+  - burn-planeswalker
+  - burn-player
+  - removal-planeswalker
+  - triggered-ability
+  - spot-removal
+  - repeatable-crime
+  - repeatable-removal
 sequence: 75
+inheritedTags:
+  - burn-creature
+  - burn-planeswalker
+  - burn-player
+  - removal-planeswalker

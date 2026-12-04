@@ -66,5 +66,8 @@ front:
   otherFrameOptions:
     avoidCoveringDevoid: true
 notes: ""
-tags: []
+tags:
+  - triggered-ability
+  - repeatable-creature-tokens
+  - cast-trigger-you
 sequence: 344

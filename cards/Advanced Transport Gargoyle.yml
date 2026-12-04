@@ -71,4 +71,6 @@ tags:
   - mana-sink
   - bottomless-mana-sink
   - evasion
+  - repeatable-pp-counters
+  - gains-pp-counters
 sequence: 16

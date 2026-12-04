@@ -64,4 +64,12 @@ notes: ""
 tags:
   - draw
   - castable-from-graveyard
+  - castable-from-nonhand
+  - alternative-cost
+  - pure-draw
+  - exile-self
+  - burst-draw
+  - scry
 sequence: 224
+inheritedTags:
+  - castable-from-nonhand

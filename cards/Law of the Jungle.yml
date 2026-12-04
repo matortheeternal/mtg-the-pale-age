@@ -66,5 +66,14 @@ front:
   centerText: never
   citationStyle: italic
 notes: ""
-tags: []
+tags:
+  - triggered-ability
+  - spot-removal
+  - multiple-targets
+  - removal-fight
+  - burn-creature
+  - removal-creature
 sequence: 191
+inheritedTags:
+  - burn-creature
+  - removal-creature

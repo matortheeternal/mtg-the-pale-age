@@ -60,5 +60,12 @@ front:
   otherFrameOptions:
     avoidCoveringDevoid: true
 notes: ""
-tags: []
+tags:
+  - discount-self
+  - land-ramp
+  - cheaper-than-mv
+  - ramp
 sequence: 354
+inheritedTags:
+  - cheaper-than-mv
+  - ramp

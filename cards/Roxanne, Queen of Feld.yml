@@ -79,4 +79,9 @@ tags:
   - repeatable-token-generator
   - lifegain
   - repeatable-lifegain
+  - repeatable-pp-counters
+  - repeatable-pure-draw
+  - pure-draw
 sequence: 277
+inheritedTags:
+  - pure-draw

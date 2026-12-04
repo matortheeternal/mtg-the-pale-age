@@ -74,4 +74,6 @@ tags:
   - move-counters
   - gains-pp-counters
   - evasion
+  - triggered-ability
+  - repeatable-pp-counters
 sequence: 197

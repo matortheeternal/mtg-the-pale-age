@@ -64,5 +64,7 @@ front:
   maxFontSize: ""
   centerText: never
 notes: ""
-tags: []
+tags:
+  - triggered-ability
+  - opponent-loses-life
 sequence: 169

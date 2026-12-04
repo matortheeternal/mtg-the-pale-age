@@ -64,5 +64,10 @@ front:
   otherFrameOptions:
     avoidCoveringDevoid: true
 notes: ""
-tags: []
+tags:
+  - triggered-ability
+  - repeatable-lifegain
+  - lifegain
 sequence: 94
+inheritedTags:
+  - lifegain

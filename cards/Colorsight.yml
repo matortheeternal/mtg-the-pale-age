@@ -68,5 +68,12 @@ front:
   maxFontSize: ""
   centerText: never
 notes: ""
-tags: []
+tags:
+  - triggered-ability
+  - activated-ability
+  - mana-filter
+  - repeatable-scry
+  - scry
 sequence: 70
+inheritedTags:
+  - scry

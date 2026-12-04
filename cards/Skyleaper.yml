@@ -63,4 +63,11 @@ tags:
   - evasion
   - tapper
   - tapper-creature
+  - death-trigger-self
+  - gains-flying
+  - death-trigger
+  - triggered-ability
 sequence: 297
+inheritedTags:
+  - death-trigger
+  - triggered-ability

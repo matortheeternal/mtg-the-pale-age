@@ -60,5 +60,7 @@ front:
   otherFrameOptions:
     avoidCoveringDevoid: true
 notes: ""
-tags: []
+tags:
+  - activated-ability
+  - repeatable-creature-tokens
 sequence: 158

@@ -71,4 +71,12 @@ tags:
   - removal
   - draw
   - cantrip
+  - pure-draw
+  - spot-removal
+  - removal-destroy
+  - activate-from-hand
+  - activated-ability
 sequence: 279
+inheritedTags:
+  - pure-draw
+  - activated-ability

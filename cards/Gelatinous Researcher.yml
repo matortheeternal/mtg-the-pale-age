@@ -68,4 +68,10 @@ tags:
   - mana-rock
   - repeatable-token-generator
   - activated-ability
+  - mana-producer
+  - ramp
+  - remove-counters
 sequence: 139
+inheritedTags:
+  - mana-producer
+  - ramp

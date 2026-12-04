@@ -70,5 +70,22 @@ front:
   otherFrameOptions:
     avoidCoveringDevoid: true
 notes: ""
-tags: []
+tags:
+  - spot-removal
+  - additional-cost
+  - gives-pp-counters
+  - modal
+  - more-expensive-than-mv
+  - removal-nonland
+  - removal-bounce
+  - move-counters
+  - removal-artifact
+  - removal-creature
+  - removal-enchantment
+  - removal-planeswalker
 sequence: 115
+inheritedTags:
+  - removal-artifact
+  - removal-creature
+  - removal-enchantment
+  - removal-planeswalker

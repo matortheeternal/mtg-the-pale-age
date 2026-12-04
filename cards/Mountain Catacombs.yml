@@ -73,4 +73,11 @@ tags:
   - recursion
   - recursion-land
   - recursion-creature
+  - activated-ability
+  - sacrifice-self
+  - painland
+  - regrowth
+  - life-payment
 sequence: 219
+inheritedTags:
+  - life-payment

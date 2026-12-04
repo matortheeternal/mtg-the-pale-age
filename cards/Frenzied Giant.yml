@@ -72,4 +72,24 @@ tags:
   - activated-ability
   - mana-sink
   - gives-menace
+  - spot-removal
+  - alternative-cost
+  - repeatable-crime
+  - burn-any
+  - repeatable-sacrifice-outlet
+  - sacrifice-outlet-artifact
+  - repeatable-removal
+  - power-matters-self
+  - scales-with-power
+  - burn-creature
+  - burn-planeswalker
+  - burn-player
+  - removal-creature
+  - removal-planeswalker
 sequence: 135
+inheritedTags:
+  - burn-creature
+  - burn-planeswalker
+  - burn-player
+  - removal-creature
+  - removal-planeswalker

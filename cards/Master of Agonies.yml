@@ -70,4 +70,12 @@ tags:
   - death-trigger-self
   - cheat-death-self
   - gains-pp-counters
+  - death-trigger
+  - triggered-ability
+  - cheat-death
+  - intervening-if-clause
 sequence: 209
+inheritedTags:
+  - death-trigger
+  - triggered-ability
+  - cheat-death

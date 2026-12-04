@@ -73,5 +73,12 @@ tags:
   - removal-burn
   - removal-creature
   - repeatable-removal
+  - attacking-matters-self
+  - attack-trigger
+  - power-boost-to-all
+  - attacking-matters
+  - triggered-ability
 oldBaseName: Greatbow Platoon
 sequence: 144
+inheritedTags:
+  - triggered-ability

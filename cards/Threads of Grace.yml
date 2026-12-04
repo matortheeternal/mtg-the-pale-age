@@ -62,4 +62,9 @@ notes: ""
 tags:
   - recursion
   - recursion-creature
+  - reanimate-creature
+  - low-mana-value-matters
+  - mana-value-matters
 sequence: 343
+inheritedTags:
+  - mana-value-matters

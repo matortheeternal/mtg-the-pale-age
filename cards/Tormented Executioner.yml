@@ -72,4 +72,13 @@ tags:
   - synergy-mill
   - death-trigger
   - death-trigger-self
+  - cheat-death
+  - triggered-ability
+  - alternative-cost
+  - opponent-loses-life
+  - intervening-if-clause
+  - life-loss-matters
 sequence: 346
+inheritedTags:
+  - cheat-death
+  - triggered-ability

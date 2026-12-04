@@ -66,4 +66,6 @@ tags:
   - triggered-ability
   - removal-bounce
   - removal-creature
+  - spot-removal
+  - leaves-trigger-self
 sequence: 285

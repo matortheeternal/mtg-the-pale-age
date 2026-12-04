@@ -6,10 +6,12 @@ front:
       sources:
         normal: true
   colorOverride: []
+  faceSymbol: null
   name: Calamitous Trio
   manaCost:
     __type: ManaCost
     symbols: 5R
+  alias: null
   artImage:
     __type: image
     width: 2132
@@ -20,6 +22,17 @@ front:
     yOffset: 0
   superType: Creature
   subType: Giant Warrior
+  rulesText: >
+    Devoid (This card has no color.)
+
+
+    As an additional cost to cast ~, discard two cards or sacrifice two
+    artifacts.
+
+
+    When ~ enters, create two 4/4 colorless Giant creature tokens.
+  flavorText: null
+  watermark: null
   flagLeft: ""
   flagRight: ""
   power: "4"
@@ -33,20 +46,6 @@ front:
   language: ""
   legalText: ""
   showFooterOverrides: false
-  rulesText: >
-    Devoid (This card has no color.)
-
-
-    As an additional cost to cast ~, discard two cards or sacrifice two
-    artifacts.
-
-
-    When ~ enters create two 4/4 colorless Giant creature tokens.
-  flavorText: null
-  chopTop: ""
-  chopBottom: ""
-  maxFontSize: ""
-  centerText: never
   frame: devoid
   artSize: auto
   crownStyle: auto
@@ -62,10 +61,22 @@ front:
   meldStyle: none
   otherFrameOptions:
     avoidCoveringDevoid: true
+  borderColor: null
+  symbolOrder: standard
+  chopTop: ""
+  chopBottom: ""
+  maxFontSize: ""
+  centerText: never
+  citationStyle: italic
+  commonSymbolStyle: standard
 notes: ""
 tags:
   - multiple-bodies
   - discard-outlet
   - sacrifice-outlet
   - sacrifice-outlet-artifact
+  - triggered-ability
+  - enters-in-company
 sequence: 55
+keywords:
+  - devoid

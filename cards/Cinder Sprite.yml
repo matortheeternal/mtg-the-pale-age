@@ -6,10 +6,12 @@ front:
       sources:
         normal: true
   colorOverride: []
+  faceSymbol: null
   name: Cinder Sprite
   manaCost:
     __type: ManaCost
     symbols: R
+  alias: null
   artImage:
     __type: image
     width: 1200
@@ -20,6 +22,17 @@ front:
     yOffset: 468
   superType: Creature
   subType: Elemental
+  rulesText: >-
+    Devoid (This card has no color.)
+
+
+    When ~ enters, it deals 1 damage to target player.
+
+
+    Spectacle {0} (You may cast this spell for its spectacle cost rather than
+    its mana cost if an opponent lost life this turn.)
+  flavorText: null
+  watermark: null
   flagLeft: ""
   flagRight: ""
   power: "1"
@@ -33,20 +46,6 @@ front:
   language: ""
   legalText: ""
   showFooterOverrides: false
-  rulesText: >-
-    Devoid (This card has no color.)
-
-
-    When ~ enters the battlefield, it deals 1 damage to target player.
-
-
-    Spectacle {0} (You may cast this spell for its spectacle cost rather than
-    its mana cost if an opponent lost life this turn.)
-  flavorText: null
-  chopTop: ""
-  chopBottom: ""
-  maxFontSize: ""
-  centerText: never
   frame: devoid
   artSize: auto
   crownStyle: auto
@@ -62,10 +61,24 @@ front:
   meldStyle: none
   otherFrameOptions:
     avoidCoveringDevoid: true
+  borderColor: null
+  symbolOrder: standard
+  chopTop: ""
+  chopBottom: ""
+  maxFontSize: ""
+  centerText: never
+  citationStyle: italic
+  commonSymbolStyle: standard
 notes: ""
 tags:
   - burn
   - burn-player
   - potentially-free
   - chaper-than-mv
+  - cheaper-than-mv
+  - triggered-ability
+  - alternative-cost
+  - life-loss-matters
 sequence: 64
+inheritedTags:
+  - cheaper-than-mv

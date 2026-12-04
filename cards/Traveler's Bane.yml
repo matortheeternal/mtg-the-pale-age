@@ -71,4 +71,10 @@ tags:
   - discard-outlet
   - untaps-self
   - untapper
+  - triggered-ability
+  - evasion
+  - repeatable-pure-draw
+  - pure-draw
 sequence: 348
+inheritedTags:
+  - pure-draw

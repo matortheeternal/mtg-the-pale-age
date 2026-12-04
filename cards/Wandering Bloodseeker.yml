@@ -66,5 +66,24 @@ front:
   maxFontSize: ""
   centerText: never
 notes: ""
-tags: []
+tags:
+  - activated-ability
+  - spot-removal
+  - gains-pp-counters
+  - repeatable-crime
+  - remove-counters
+  - burn-any
+  - repeatable-removal
+  - pinger
+  - burn-creature
+  - burn-planeswalker
+  - burn-player
+  - removal-creature
+  - removal-planeswalker
 sequence: 374
+inheritedTags:
+  - burn-creature
+  - burn-planeswalker
+  - burn-player
+  - removal-creature
+  - removal-planeswalker

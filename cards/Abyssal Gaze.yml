@@ -65,5 +65,7 @@ front:
   otherFrameOptions:
     avoidCoveringDevoid: true
 notes: ""
-tags: []
+tags:
+  - combat-trick
+  - shrink
 sequence: 10

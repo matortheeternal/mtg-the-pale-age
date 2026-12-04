@@ -69,4 +69,8 @@ tags:
   - move-counters
   - gains-curious
   - gives-curious
+  - triggered-ability
 sequence: 20
+keywords:
+  - devoid
+  - transfuse

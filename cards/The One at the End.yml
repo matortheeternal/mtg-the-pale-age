@@ -74,5 +74,16 @@ front:
   otherFrameOptions:
     avoidCoveringDevoid: true
 notes: ""
-tags: []
+tags:
+  - discount-self
+  - mill-opponent
+  - castable-from-exile
+  - unblockable
+  - cheaper-than-mv
+  - castable-from-nonhand
+  - evasion
 sequence: 334
+inheritedTags:
+  - cheaper-than-mv
+  - castable-from-nonhand
+  - evasion

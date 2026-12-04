@@ -56,5 +56,11 @@ front:
   centerText: never
   citationStyle: italic
 notes: ""
-tags: []
+tags:
+  - activated-ability
+  - repeatable-lifegain
+  - mana-filter
+  - lifegain
 sequence: 259
+inheritedTags:
+  - lifegain

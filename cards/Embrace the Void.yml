@@ -65,5 +65,13 @@ front:
   otherFrameOptions:
     avoidCoveringDevoid: true
 notes: ""
-tags: []
+tags:
+  - spot-removal
+  - removal-destroy
+  - additional-cost
+  - modal
+  - opponent-loses-life
+  - more-expensive-than-mv
+  - removal-creature
+  - group-slug
 sequence: 105

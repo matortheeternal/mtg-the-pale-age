@@ -59,4 +59,10 @@ notes: ""
 tags:
   - ramp
   - gives-pp-counters
+  - activated-ability
+  - mana-dork
+  - mana-producer
+  - repeatable-pp-counters
 sequence: 84
+inheritedTags:
+  - mana-producer

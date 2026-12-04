@@ -59,5 +59,11 @@ front:
   otherFrameOptions:
     avoidCoveringDevoid: true
 notes: ""
-tags: []
+tags:
+  - triggered-ability
+  - activated-ability
+  - repeatable-crime
+  - remove-counters
+  - cast-trigger-you
+  - flicker-creature
 sequence: 352

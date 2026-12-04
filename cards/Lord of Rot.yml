@@ -76,4 +76,8 @@ tags:
   - removal-toughness
   - repeatable-removal
   - sweeper
+  - removal-creature
+  - remove-counters
 sequence: 196
+inheritedTags:
+  - removal-creature

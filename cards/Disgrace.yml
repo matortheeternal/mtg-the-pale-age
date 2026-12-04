@@ -59,6 +59,14 @@ front:
   otherFrameOptions:
     avoidCoveringDevoid: true
 notes: ""
-tags: []
+tags:
+  - spot-removal
+  - removal-creature
+  - lifegain
+  - removal-exile
+  - scales-with-mana-value
+  - mana-value-matters
 oldBaseName: Pillory
 sequence: 93
+inheritedTags:
+  - mana-value-matters

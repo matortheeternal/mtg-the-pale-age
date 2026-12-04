@@ -68,5 +68,11 @@ front:
   otherFrameOptions:
     avoidCoveringDevoid: true
 notes: vehicle that crews vehicles?
-tags: []
+tags:
+  - triggered-ability
+  - activated-ability
+  - spot-removal
+  - evasion
+  - removal-destroy
+  - removal-artifact
 sequence: 361

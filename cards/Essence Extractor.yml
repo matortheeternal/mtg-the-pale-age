@@ -70,4 +70,11 @@ tags:
   - sacrifice-outlet-creature
   - sacrifice-outlet-artifact
   - sacrifice-outlet-token
+  - mana-producer
+  - ramp
+  - activated-ability
+  - mana-filter
 sequence: 111
+inheritedTags:
+  - mana-producer
+  - ramp

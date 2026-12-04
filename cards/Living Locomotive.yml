@@ -70,4 +70,10 @@ tags:
   - mana-sink
   - animate-self
   - activated-ability
+  - mana-producer
+  - ramp
+  - triggered-ability
 sequence: 194
+inheritedTags:
+  - mana-producer
+  - ramp

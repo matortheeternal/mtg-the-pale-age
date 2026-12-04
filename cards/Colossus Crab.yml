@@ -70,4 +70,11 @@ tags:
   - freeze-creature
   - freeze-artifact
   - tapper
+  - attacking-matters-self
+  - attack-trigger
+  - protects-self
+  - multiple-targets
+  - triggered-ability
 sequence: 72
+inheritedTags:
+  - triggered-ability

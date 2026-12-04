@@ -65,5 +65,8 @@ front:
   centerText: never
   citationStyle: italic
 notes: ""
-tags: []
+tags:
+  - triggered-ability
+  - freeze-creature
+  - tapper-creature
 sequence: 190

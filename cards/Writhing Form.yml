@@ -65,4 +65,8 @@ tags:
   - peek-library
   - mill
   - triggered-ability
+  - pure-draw
+  - leaves-trigger-self
 sequence: 383
+inheritedTags:
+  - pure-draw

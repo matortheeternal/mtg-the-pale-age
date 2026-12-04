@@ -72,4 +72,13 @@ tags:
   - sacrifice-outlet-land
   - sacrifice-outlet-creature
   - sacrifice-outlet-artifact
+  - activated-ability
+  - repeatable-pp-counters
+  - gains-pp-counters
+  - protects-self
+  - repeatable-sacrifice-outlet
+  - discount-self
+  - cheaper-than-mv
 sequence: 160
+inheritedTags:
+  - cheaper-than-mv

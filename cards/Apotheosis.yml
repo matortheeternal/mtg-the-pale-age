@@ -6,10 +6,12 @@ front:
       sources:
         normal: true
   colorOverride: []
+  faceSymbol: null
   name: Apotheosis
   manaCost:
     __type: ManaCost
     symbols: 3WW
+  alias: null
   artImage:
     __type: image
     width: 906
@@ -20,6 +22,18 @@ front:
     yOffset: 0
   superType: Enchantment
   subType: Aura
+  rulesText: >-
+    Devoid (This card has no color.)
+
+
+    Enchant nontoken creature
+
+
+    Enchanted creature is a white Angel with base power and toughness 4/4, and
+    has flying, vigilance, and lifelink. (It loses all other colors and all
+    other creature types.)
+  flavorText: null
+  watermark: null
   flagLeft: ""
   flagRight: ""
   power: ""
@@ -33,18 +47,6 @@ front:
   language: ""
   legalText: ""
   showFooterOverrides: false
-  faceSymbol: null
-  rulesText: >-
-    Devoid (This card has no color.)
-
-
-    Enchant nontoken creature
-
-
-    Enchanted creature is a white Angel with base power and toughness 4/4, and
-    has flying, vigilance, and lifelink. (It loses all other colors and all
-    other creature types.)
-  flavorText: null
   frame: devoid
   artSize: auto
   crownStyle: auto
@@ -60,10 +62,14 @@ front:
   meldStyle: none
   otherFrameOptions:
     avoidCoveringDevoid: true
+  borderColor: null
+  symbolOrder: standard
   chopTop: ""
   chopBottom: ""
   maxFontSize: ""
   centerText: never
+  citationStyle: italic
+  commonSymbolStyle: standard
 notes: ""
 tags:
   - shapechange
@@ -73,4 +79,9 @@ tags:
   - gives-lifelink
   - repeatable-lifegain
   - lifegain
+  - evasion
+  - gives-vigilance
 sequence: 25
+ignoredInspections:
+  - '["keyword-devoid","front","rulesText",["Devoid (This card has no
+    color.)",0,6,0,1]]'

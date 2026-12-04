@@ -64,4 +64,8 @@ tags:
   - synergy-sacrifice
   - triggered-ability
   - death-trigger-self
+  - death-trigger
+  - opponent-loses-life
 sequence: 295
+inheritedTags:
+  - death-trigger

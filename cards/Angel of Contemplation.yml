@@ -1,5 +1,5 @@
 front:
-  template: magic/M15/Main
+  template: auto
   colors:
     - char: w
       name: white
@@ -60,6 +60,19 @@ front:
   meldStyle: none
   otherFrameOptions:
     avoidCoveringDevoid: true
+  faceSymbol: null
+  alias: null
+  watermark: null
+  borderColor: null
+  symbolOrder: standard
+  citationStyle: italic
+  commonSymbolStyle: standard
 notes: ""
-tags: []
+tags:
+  - activated-ability
+  - evasion
+  - repeatable-lifegain
+  - lifegain
 sequence: 21
+inheritedTags:
+  - lifegain

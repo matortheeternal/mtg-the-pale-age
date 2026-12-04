@@ -68,5 +68,16 @@ front:
   otherFrameOptions:
     avoidCoveringDevoid: true
 notes: ""
-tags: []
+tags:
+  - activated-ability
+  - mana-filter
+  - triggered-ability
+  - repeatable-pure-draw
+  - pure-draw
+  - draw
 sequence: 222
+keywords:
+  - curious
+inheritedTags:
+  - pure-draw
+  - draw

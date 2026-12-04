@@ -74,4 +74,9 @@ tags:
   - removal-enchantment
   - removal-artifact
   - spot-removal
+  - removal-planeswalker
+  - triggered-ability
+  - removal-destroy
 sequence: 267
+inheritedTags:
+  - removal-planeswalker

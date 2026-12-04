@@ -61,5 +61,13 @@ front:
   maxFontSize: ""
   centerText: never
 notes: ""
-tags: []
+tags:
+  - triggered-ability
+  - repeatable-pure-draw
+  - landfall
+  - pure-draw
+  - draw
 sequence: 157
+inheritedTags:
+  - pure-draw
+  - draw

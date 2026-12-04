@@ -67,4 +67,8 @@ tags:
   - repeatable-draw
   - activated-ability
   - mana-sink
+  - repeatable-pure-draw
+  - pure-draw
 sequence: 252
+inheritedTags:
+  - pure-draw

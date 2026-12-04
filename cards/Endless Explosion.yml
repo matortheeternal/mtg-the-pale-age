@@ -67,4 +67,8 @@ tags:
   - burn
   - burn-creature
   - death-trigger
+  - triggered-ability
+  - sweeper
 sequence: 106
+inheritedTags:
+  - triggered-ability

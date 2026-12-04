@@ -72,4 +72,9 @@ tags:
   - removal-fight
   - removal
   - removal-creature
+  - burn-creature
+  - triggered-ability
+  - spot-removal
 sequence: 269
+inheritedTags:
+  - burn-creature

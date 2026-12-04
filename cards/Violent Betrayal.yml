@@ -70,4 +70,8 @@ tags:
   - burn-creature
   - one-sided-fight
   - power-matters
+  - scales-with-power
+  - alternative-cost
 sequence: 370
+inheritedTags:
+  - scales-with-power

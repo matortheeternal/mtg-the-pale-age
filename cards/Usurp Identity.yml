@@ -68,4 +68,9 @@ tags:
   - removal-artifact
   - removal-creature
   - removal-enchantment
+  - spot-removal
+  - removal-nonland
+  - removal-planeswalker
 sequence: 360
+inheritedTags:
+  - removal-planeswalker

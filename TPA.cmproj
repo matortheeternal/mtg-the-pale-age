@@ -56,7 +56,7 @@ export:
   WebExporter:
     Test: ""
     test: ""
-    baseUrl: https://cdn.jsdelivr.net/gh/matortheeternal/mtg-the-pale-age@master
+    baseUrl: https://raw.githubusercontent.com/matortheeternal/mtg-the-pale-age/refs/heads/master/
   TTSSpawnerExporter:
     basePath: https://raw.githubusercontent.com/matortheeternal/mtg-the-pale-age/refs/heads/master/
     ttsBasePath: https://raw.githubusercontent.com/matortheeternal/mtg-the-pale-age/refs/heads/master/dist/tts
@@ -102,3 +102,57 @@ skeleton:
     uncommon: []
     common: []
 imageExportPath: dist/images/
+customKeywords:
+  - name: Transfuse
+    reminder: Whenever another creature enters, you may move a counter from this
+      creature onto it.
+    reminders:
+      - Whenever another creature enters, you may move a counter from this
+        creature onto it.
+      - Whenever another creature enters, you may move a counter from this
+        enchantment onto it.
+      - Whenever another creature enters, you may move a counter from this
+        artifact onto it.
+      - A creature with transfuse has "Whenever another creature enters, you may
+        move a counter from this creature onto it."
+    reminderTypes:
+      Whenever another creature enters, you may move a counter from this creature onto it.: static
+      Whenever another creature enters, you may move a counter from this enchantment onto it.: static
+      Whenever another creature enters, you may move a counter from this artifact onto it.: static
+      A creature with transfuse has "Whenever another creature enters, you may move a counter from this creature onto it.": anthem
+    tiers:
+      U: primary
+      G: primary
+      B: tertiary
+  - name: Consume
+    reminder: As this enters, you may sacrifice any number of creatures and/or
+      tokens. Put a +1/+1 counter on this for each sacrificed and each counter
+      they had.
+    reminderTypes:
+      As this enters, you may sacrifice any number of creatures and/or tokens. Put a +1/+1 counter on this for each sacrificed and each counter they had.: static
+    tiers:
+      B: primary
+      G: secondary
+  - name: Curious
+    reminder: Whenever this creature deals damage to an opponent, you may draw a card.
+    reminders:
+      - Whenever this creature deals damage to an opponent, you may draw a card.
+      - Whenever it deals damage to an opponent, you may draw a card.
+    reminderTypes:
+      Whenever this creature deals damage to an opponent, you may draw a card.: static
+      Whenever it deals damage to an opponent, you may draw a card.: granted
+    tiers:
+      U: primary
+  - name: Legendary crew
+    reminder: "Tap any number of legendary creatures you control with total power
+      {parameter} or more: This Vehicle becomes an artifact creature until end
+      of turn."
+    reminderTypes:
+      "Tap any number of legendary creatures you control with total power {parameter} or more: This Vehicle becomes an artifact creature until end of turn.": static
+customKeywordActions: []
+inspectionOverrides:
+  keyword-devoid:
+    tiers:
+      W: secondary
+  unrecognized-text:
+    disabled: true

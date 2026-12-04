@@ -38,7 +38,7 @@ front:
     Devoid (This card has no color.)
 
 
-    Consume (As this enters, you may sacrifice any number of creatures and
+    Consume (As this enters, you may sacrifice any number of creatures and/or
     tokens. Put a +1/+1 counter on this for each sacrificed and each counter
     they had.)
 
@@ -74,4 +74,5 @@ tags:
   - force-draw
   - life-for-cards
   - opponent-loses-life
+  - triggered-ability
 sequence: 206

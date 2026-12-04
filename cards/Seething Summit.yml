@@ -65,4 +65,9 @@ front:
 notes: ""
 tags:
   - ritual
+  - ramp
+  - activated-ability
+  - sacrifice-self
 sequence: 288
+inheritedTags:
+  - ramp

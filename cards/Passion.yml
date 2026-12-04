@@ -72,4 +72,10 @@ tags:
   - death-trigger
   - death-trigger-self
   - untapper
+  - pure-draw
+  - triggered-ability
+  - activated-ability
 sequence: 249
+inheritedTags:
+  - pure-draw
+  - triggered-ability

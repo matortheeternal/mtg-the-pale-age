@@ -67,4 +67,11 @@ tags:
   - gains-pp-counters
   - repeatable-token-generator
   - triggered-ability
+  - cheat-death
+  - death-trigger-self
+  - intervening-if-clause
+  - death-trigger
 sequence: 355
+inheritedTags:
+  - cheat-death
+  - death-trigger

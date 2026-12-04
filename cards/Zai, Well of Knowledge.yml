@@ -1,5 +1,5 @@
 front:
-  template: magic/M15/Main
+  template: auto
   colors:
     - char: w
       name: white
@@ -24,8 +24,16 @@ front:
     yOffset: 4
   superType: Legendary Creature
   subType: Sphinx
-  flagLeft: ""
-  flagRight: ""
+  rulesText: |-
+    Ward—Exile four cards from your graveyard.
+
+    Flying
+
+    Whenever you cast or copy a noncreature spell, draw a card.
+
+    @'s power is equal to the number of cards you own in exile.
+  flavorText: null
+  watermark: null
   power: "*"
   toughness: "7"
   showPT: true
@@ -37,21 +45,29 @@ front:
   language: ""
   legalText: ""
   showFooterOverrides: false
-  rulesText: |-
-    Ward—Exile four cards from your graveyard.
-
-    Flying
-
-    Whenever you cast or copy a noncreature spell, draw a card.
-
-    @'s power is equal to the number of cards you own in exile.
-  flavorText: null
+  frame: auto
+  artSize: auto
+  dualLandBlend: gradient
+  nonbasicLandColoring: trimAndTextbox
+  multicolorGradient: full
+  artifactGradient: full
+  colorlessStyle: standard
+  frameOpacity: 75
+  hybridStyle: []
+  hybridBlendStyle: grey
+  borderColor: null
+  nameFont: auto
+  symbolOrder: standard
   chopTop: "2"
   chopBottom: ""
   maxFontSize: ""
   centerText: never
-  frame: auto
-  artSize: auto
+  citationStyle: italic
+  commonSymbolStyle: standard
+  faceSymbol: null
+  alias: null
+  flagLeft: ""
+  flagRight: ""
   crownStyle: auto
   nyxStyle: auto
   vehicleStyle: auto
@@ -60,15 +76,23 @@ front:
   draftStyle: auto
   miracleStyle: auto
   ubStyle: auto
-  hybridStyle: []
-  hybridBlendStyle: grey
   meldStyle: none
   otherFrameOptions:
     avoidCoveringDevoid: true
+  preText: ""
+  postText: ""
 notes: ""
 tags:
   - non-mana-ward
   - exile-matters
   - draw
   - triggered-ability
+  - evasion
+  - protects-self
+  - repeatable-pure-draw
+  - cast-trigger-you
+  - cda-power
+  - pure-draw
 sequence: 386
+inheritedTags:
+  - pure-draw

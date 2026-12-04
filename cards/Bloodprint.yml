@@ -75,4 +75,15 @@ tags:
   - repeatable-removal
   - removal-creature
   - pinger
+  - burn-creature
+  - burn-planeswalker
+  - burn-player
+  - removal-planeswalker
+  - triggered-ability
+  - gives-pp-counters
 sequence: 46
+inheritedTags:
+  - burn-creature
+  - burn-planeswalker
+  - burn-player
+  - removal-planeswalker

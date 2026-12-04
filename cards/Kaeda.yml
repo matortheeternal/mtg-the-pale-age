@@ -47,5 +47,10 @@ front:
   maxFontSize: ""
   centerText: never
 notes: ""
-tags: []
+tags:
+  - activated-ability
+  - gives-haste
+  - gives-protection
+  - devoid-counter
+  - indestructible-counter
 sequence: 184

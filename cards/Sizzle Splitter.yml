@@ -1,5 +1,5 @@
 front:
-  template: magic/M15/Main
+  template: auto
   colors:
     - char: u
       name: blue
@@ -66,6 +66,13 @@ front:
   meldStyle: none
   otherFrameOptions:
     avoidCoveringDevoid: true
+  faceSymbol: null
+  alias: null
+  watermark: null
+  borderColor: null
+  symbolOrder: standard
+  citationStyle: italic
+  commonSymbolStyle: standard
 notes: ""
 tags:
   - draw
@@ -75,4 +82,14 @@ tags:
   - gains-flying
   - gains-haste
   - firebreathing
+  - evasion
+  - activated-ability
+  - repeatable-sacrifice-outlet
+  - sacrifice-outlet-artifact
+  - mana-sink
+  - repeatable-loot
+  - loot
 sequence: 292
+inheritedTags:
+  - evasion
+  - loot

@@ -68,5 +68,6 @@ notes: |-
   lifegain
   protection
   buffs
-tags: []
+tags:
+  - gives-pp-counters
 sequence: 38

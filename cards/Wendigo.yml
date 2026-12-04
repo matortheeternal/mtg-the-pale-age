@@ -76,4 +76,10 @@ tags:
   - sacrifice-outlet-token
   - drain-life
   - gains-pp-counters
+  - lifegain
+  - triggered-ability
+  - opponent-loses-life
+  - group-slug
 sequence: 380
+inheritedTags:
+  - lifegain

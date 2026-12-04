@@ -69,5 +69,17 @@ front:
   maxFontSize: ""
   centerText: never
 notes: ""
-tags: []
+tags:
+  - triggered-ability
+  - repeatable-pp-counters
+  - gives-pp-counters
+  - repeatable-lifegain
+  - cast-trigger-you
+  - gives-lifelink
+  - lifegain
+  - gives-curious
 sequence: 100
+inheritedTags:
+  - lifegain
+keywords:
+  - enchant

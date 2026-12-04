@@ -41,5 +41,12 @@ front:
   centerText: never
   citationStyle: italic
 notes: ""
-tags: []
+tags:
+  - activated-ability
+  - mana-rock
+  - mana-producer
+  - ramp
 sequence: 174
+inheritedTags:
+  - mana-producer
+  - ramp

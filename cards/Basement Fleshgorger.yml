@@ -74,4 +74,8 @@ tags:
   - sacrifice-outlet-token
   - gains-pp-counters
   - remove-counters
+  - reflexive-trigger
+  - triggered-ability
 sequence: 34
+inheritedTags:
+  - triggered-ability

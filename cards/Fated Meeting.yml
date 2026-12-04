@@ -1,5 +1,5 @@
 front:
-  template: magic/M15/Saga
+  template: auto
   colors:
     - char: g
       name: green
@@ -53,6 +53,13 @@ front:
   chopBottom: ""
   maxFontSize: ""
   centerText: never
+  faceSymbol: null
+  postText: ""
+  symbolOrder: standard
+  citationStyle: italic
+  commonSymbolStyle: standard
 notes: ""
-tags: []
+tags:
+  - power-boost-to-all
+  - toughness-boost-to-all
 sequence: 121

@@ -1,5 +1,5 @@
 front:
-  template: magic/M15/Saga
+  template: auto
   colors:
     - char: b
       name: black
@@ -55,6 +55,9 @@ front:
   chopBottom: ""
   maxFontSize: ""
   centerText: never
+  symbolOrder: standard
+  citationStyle: italic
+  commonSymbolStyle: standard
 notes: ""
 tags:
   - removal
@@ -71,4 +74,9 @@ tags:
   - reanimate-from-any
   - removal-toughness
   - graveyard-fuel
+  - reanimate-from-opponent
+  - spot-removal
+  - cards-in-graveyard-matter
 sequence: 325
+inheritedTags:
+  - reanimate-from-opponent

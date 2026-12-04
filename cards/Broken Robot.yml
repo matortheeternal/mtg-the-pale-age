@@ -66,4 +66,12 @@ tags:
   - restricted-mana
   - mana-rock
   - draw
+  - mana-producer
+  - ramp
+  - triggered-ability
+  - pure-draw
+  - leaves-trigger-self
 sequence: 50
+inheritedTags:
+  - mana-producer
+  - ramp

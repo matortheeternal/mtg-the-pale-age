@@ -71,4 +71,10 @@ tags:
   - evasion
   - leaves-battlefield-trigger
   - triggered-ability
+  - mana-producer
+  - ramp
+  - leaves-trigger-self
 sequence: 379
+inheritedTags:
+  - mana-producer
+  - ramp

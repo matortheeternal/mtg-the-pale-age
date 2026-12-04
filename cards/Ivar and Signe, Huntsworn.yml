@@ -74,4 +74,9 @@ front:
 notes: ""
 tags:
   - gives-pp-counters
+  - triggered-ability
+  - activated-ability
+  - repeatable-pp-counters
+  - remove-counters
+  - gives-haste
 sequence: 183

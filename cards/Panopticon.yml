@@ -58,5 +58,13 @@ front:
   otherFrameOptions:
     avoidCoveringDevoid: true
 notes: ""
-tags: []
+tags:
+  - activated-ability
+  - burst-draw
+  - mana-sink
+  - discard
+  - wheel-symmetrical
+  - draw
 sequence: 246
+inheritedTags:
+  - draw

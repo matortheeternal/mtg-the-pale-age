@@ -67,4 +67,15 @@ tags:
   - restricted-mana
   - activated-ability
   - draw
+  - mana-producer
+  - ramp
+  - pure-draw
+  - burst-draw
+  - adds-multiple-mana
+  - egg
+  - sacrifice-self
 sequence: 79
+inheritedTags:
+  - mana-producer
+  - ramp
+  - sacrifice-self

@@ -69,4 +69,9 @@ tags:
   - gains-pp-counters
   - gives-pp-counters
   - move-counters
+  - repeatable-pp-counters
+  - triggered-ability
 sequence: 159
+keywords:
+  - equip
+  - transfuse

@@ -66,5 +66,25 @@ front:
   maxFontSize: ""
   centerText: never
 notes: ""
-tags: []
+tags:
+  - spot-removal
+  - additional-cost
+  - gives-pp-counters
+  - modal
+  - more-expensive-than-mv
+  - burn-any
+  - multiple-targets
+  - trample-counter
+  - removal-fight
+  - burn-creature
+  - burn-planeswalker
+  - burn-player
+  - removal-creature
+  - removal-planeswalker
 sequence: 122
+inheritedTags:
+  - burn-creature
+  - burn-planeswalker
+  - burn-player
+  - removal-creature
+  - removal-planeswalker

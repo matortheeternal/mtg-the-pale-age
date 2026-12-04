@@ -76,4 +76,11 @@ tags:
   - activated-ability
   - removal-artifact
   - removal-enchantment
+  - pure-draw
+  - removal-nonland
+  - draw
+  - removal-planeswalker
 sequence: 125
+inheritedTags:
+  - draw
+  - removal-planeswalker

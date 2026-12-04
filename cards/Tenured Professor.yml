@@ -66,5 +66,16 @@ front:
   centerText: never
   citationStyle: italic
 notes: ""
-tags: []
+tags:
+  - triggered-ability
+  - mill-each
+  - activate-from-graveyard
+  - reanimate-self
+  - mill-opponent
+  - mill-self
+  - activated-ability
 sequence: 322
+inheritedTags:
+  - mill-opponent
+  - mill-self
+  - activated-ability

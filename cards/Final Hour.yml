@@ -71,4 +71,7 @@ tags:
   - sacrifice-outlet
   - sacrifice-outlet-token
   - sacrifice-outlet-creature
+  - additional-cost
+  - sacrifice-outlet-artifact
+  - sacrifice-outlet-land
 sequence: 127

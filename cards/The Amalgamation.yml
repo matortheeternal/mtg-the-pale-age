@@ -82,4 +82,9 @@ tags:
   - activated-ability
   - mana-sink
   - remove-counters
+  - evasion
+  - triggered-ability
+  - repeatable-sacrifice-outlet
 sequence: 326
+inheritedTags:
+  - evasion

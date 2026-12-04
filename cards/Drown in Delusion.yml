@@ -66,5 +66,9 @@ front:
   otherFrameOptions:
     avoidCoveringDevoid: true
 notes: ""
-tags: []
+tags:
+  - removal-toughness
+  - removal-creature
 sequence: 96
+inheritedTags:
+  - removal-creature

@@ -70,4 +70,8 @@ tags:
   - repeatable-token-generator
   - lifegain
   - repeatable-lifegain
+  - triggered-ability
+  - repeatable-pp-counters
+  - gives-pp-counters
+  - pridemate
 sequence: 368

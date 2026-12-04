@@ -69,4 +69,13 @@ tags:
   - cast-trigger-you
   - synergy-colorless
   - opponent-loses-life
+  - mill-opponent
+  - mill-self
+  - triggered-ability
+  - repeatable-pure-draw
+  - pure-draw
 sequence: 330
+inheritedTags:
+  - mill-opponent
+  - mill-self
+  - pure-draw

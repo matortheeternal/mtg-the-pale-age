@@ -74,4 +74,6 @@ tags:
   - combat-neutral-damage-trigger
   - triggered-ability
   - activated-ability
+  - evasion
+  - gives-flying
 sequence: 310

@@ -74,4 +74,10 @@ tags:
   - multiple-targets
   - removal-creature
   - removal
+  - burn-creature
+  - spot-removal
+  - protects-creature
+  - gives-hexproof
 sequence: 214
+inheritedTags:
+  - burn-creature

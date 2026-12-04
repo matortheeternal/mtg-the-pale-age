@@ -68,4 +68,16 @@ tags:
   - spot-removal
   - mana-rock
   - restricted-mana
+  - mana-producer
+  - ramp
+  - burn-any
+  - burn-planeswalker
+  - burn-player
+  - removal-planeswalker
 sequence: 338
+inheritedTags:
+  - mana-producer
+  - ramp
+  - burn-planeswalker
+  - burn-player
+  - removal-planeswalker

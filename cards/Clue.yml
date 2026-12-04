@@ -41,5 +41,13 @@ front:
   centerText: never
   citationStyle: italic
 notes: ""
-tags: []
+tags:
+  - activated-ability
+  - pure-draw
+  - egg
+  - draw
+  - sacrifice-self
 sequence: 68
+inheritedTags:
+  - draw
+  - sacrifice-self

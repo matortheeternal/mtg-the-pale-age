@@ -65,5 +65,6 @@ front:
   maxFontSize: ""
   centerText: never
 notes: ""
-tags: []
+tags:
+  - activated-ability
 sequence: 236

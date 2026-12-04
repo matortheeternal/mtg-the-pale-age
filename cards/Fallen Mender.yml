@@ -64,5 +64,13 @@ front:
   maxFontSize: ""
   centerText: never
 notes: ""
-tags: []
+tags:
+  - repeatable-lifegain
+  - french-vanilla
+  - cheat-death-self
+  - lifegain
+  - cheat-death
 sequence: 117
+inheritedTags:
+  - lifegain
+  - cheat-death

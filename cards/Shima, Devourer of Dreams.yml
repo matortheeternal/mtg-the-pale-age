@@ -69,5 +69,8 @@ front:
   otherFrameOptions:
     avoidCoveringDevoid: true
 notes: ""
-tags: []
+tags:
+  - triggered-ability
+  - evasion
+  - cards-in-graveyard-matter
 sequence: 290

@@ -66,4 +66,8 @@ tags:
   - removal
   - removal-artifact
   - removal-enchantment
+  - removal-destroy
+  - additional-cost
+  - sweeper
+  - rescue-creature
 sequence: 60

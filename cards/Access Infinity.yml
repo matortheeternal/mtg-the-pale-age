@@ -66,4 +66,9 @@ tags:
   - bottomless-mana-sink
   - repeatable-draw
   - draw-engine
+  - pure-draw
+  - activated-ability
+  - hand-size-increase
 sequence: 11
+inheritedTags:
+  - pure-draw

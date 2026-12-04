@@ -60,5 +60,11 @@ front:
   otherFrameOptions:
     avoidCoveringDevoid: true
 notes: ""
-tags: []
+tags:
+  - triggered-ability
+  - evasion
+  - repeatable-lifegain
+  - lifegain
 sequence: 35
+inheritedTags:
+  - lifegain

@@ -73,4 +73,15 @@ tags:
   - repeatable-removal
   - removal
   - removal-creature
+  - burn-creature
+  - burn-planeswalker
+  - burn-player
+  - removal-planeswalker
+  - activated-ability
+  - spot-removal
 sequence: 165
+inheritedTags:
+  - burn-creature
+  - burn-planeswalker
+  - burn-player
+  - removal-planeswalker

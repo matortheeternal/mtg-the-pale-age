@@ -67,5 +67,12 @@ front:
   otherFrameOptions:
     avoidCoveringDevoid: true
 notes: ""
-tags: []
+tags:
+  - death-trigger
+  - triggered-ability
+  - move-counters
 sequence: 113
+inheritedTags:
+  - triggered-ability
+keywords:
+  - transfuse

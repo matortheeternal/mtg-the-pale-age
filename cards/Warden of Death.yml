@@ -63,5 +63,16 @@ front:
   maxFontSize: ""
   centerText: never
 notes: ""
-tags: []
+tags:
+  - evasion
+  - opponent-loses-life
+  - repeatable-lifegain
+  - group-slug
+  - death-trigger
+  - drain-life
+  - lifegain
+  - triggered-ability
 sequence: 375
+inheritedTags:
+  - lifegain
+  - triggered-ability

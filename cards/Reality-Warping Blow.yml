@@ -71,4 +71,12 @@ tags:
   - power-doubler
   - power-matters
   - removal-creature
+  - burn-creature
+  - scales-with-power
+  - spot-removal
+  - alternative-cost
+  - life-loss-matters
 sequence: 270
+inheritedTags:
+  - burn-creature
+  - scales-with-power

@@ -71,4 +71,11 @@ tags:
   - sacrifice-outlet
   - sacrifice-outlet-artifact
   - activated-ability
+  - repeatable-pp-counters
+  - attacking-matters-self
+  - attack-trigger
+  - draw
+  - triggered-ability
 sequence: 126
+inheritedTags:
+  - triggered-ability

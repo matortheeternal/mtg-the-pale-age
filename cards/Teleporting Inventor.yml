@@ -72,4 +72,7 @@ tags:
   - bounce-self
   - recursion
   - gives-castable-from-exile
+  - triggered-ability
+  - activated-ability
+  - rescue-creature
 sequence: 320

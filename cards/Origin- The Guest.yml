@@ -1,5 +1,5 @@
 front:
-  template: magic/M15/SagaCreature
+  template: auto
   colors:
     - char: w
       name: white
@@ -62,6 +62,12 @@ front:
   chopBottom: ""
   maxFontSize: ""
   centerText: never
+  symbolOrder: standard
+  citationStyle: italic
+  commonSymbolStyle: standard
 notes: ""
-tags: []
+tags:
+  - gives-pp-counters
+  - gains-pp-counters
+  - scry
 sequence: 241

@@ -63,5 +63,8 @@ front:
   otherFrameOptions:
     avoidCoveringDevoid: true
 notes: ""
-tags: []
+tags:
+  - activated-ability
+  - gives-pp-counters
+  - sacrifice-self
 sequence: 63

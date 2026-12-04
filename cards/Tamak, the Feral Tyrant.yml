@@ -72,4 +72,10 @@ tags:
   - sacrifice-outlet-creature
   - triggered-ability
   - gains-pp-counters
+  - repeatable-pp-counters
+  - protects-self
+  - pp-counters-matter
+  - counters-matter
 sequence: 317
+inheritedTags:
+  - counters-matter

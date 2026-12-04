@@ -68,4 +68,15 @@ tags:
   - triggered-ability
   - death-trigger-self
   - cheat-death-self
+  - death-trigger
+  - cheat-death
+  - intervening-if-clause
+  - move-counters
+  - french-vanilla
 sequence: 280
+inheritedTags:
+  - death-trigger
+  - cheat-death
+keywords:
+  - transfuse
+  - undying

@@ -74,4 +74,8 @@ notes: ""
 tags:
   - token-multiplier
   - go-wide-matters
+  - repeatable-lifegain
+  - lifegain
 sequence: 151
+inheritedTags:
+  - lifegain

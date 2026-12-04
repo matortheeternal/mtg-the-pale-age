@@ -73,4 +73,11 @@ tags:
   - hand-neutral
   - bounce
   - bounce-creature
+  - pure-draw
+  - draw
+  - spot-removal
+  - removal-bounce
 sequence: 250
+inheritedTags:
+  - pure-draw
+  - draw

@@ -1,5 +1,5 @@
 front:
-  template: magic/M15/SagaCreature
+  template: auto
   colors:
     - char: u
       name: blue
@@ -56,6 +56,18 @@ front:
   chopBottom: ""
   maxFontSize: ""
   centerText: never
+  symbolOrder: standard
+  citationStyle: italic
+  commonSymbolStyle: standard
 notes: ""
-tags: []
+tags:
+  - spot-removal
+  - removal-destroy
+  - removal-creature
+  - loot
+  - discard-outlet
+  - draw
 sequence: 243
+inheritedTags:
+  - discard-outlet
+  - draw

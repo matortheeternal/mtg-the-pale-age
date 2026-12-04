@@ -69,4 +69,14 @@ tags:
   - mill
   - mill-each
   - gains-indestructible
+  - mill-opponent
+  - mill-self
+  - protects-self
+  - attacking-matters-self
+  - attack-trigger
+  - block-trigger
 sequence: 163
+inheritedTags:
+  - mill-opponent
+  - mill-self
+  - protects-self

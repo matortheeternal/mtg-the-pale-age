@@ -77,4 +77,9 @@ tags:
   - activated-ability
   - triggered-ability
   - death-trigger
+  - repeatable-pp-counters
+  - gains-pp-counters
+  - repeatable-sacrifice-outlet
+  - sacrifice-outlet-artifact
+  - sacrifice-outlet-creature
 sequence: 45

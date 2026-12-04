@@ -69,5 +69,12 @@ front:
   maxFontSize: ""
   centerText: never
 notes: ""
-tags: []
+tags:
+  - activated-ability
+  - sacrifice-self
+  - painland
+  - regrowth
+  - life-payment
 sequence: 296
+inheritedTags:
+  - life-payment

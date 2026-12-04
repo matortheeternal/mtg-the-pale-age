@@ -60,5 +60,9 @@ front:
   otherFrameOptions:
     avoidCoveringDevoid: true
 notes: ""
-tags: []
+tags:
+  - combat-trick
+  - gives-double-strike
+  - gives-indestructible
+  - protects-all
 sequence: 62

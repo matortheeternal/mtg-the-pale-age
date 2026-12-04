@@ -70,4 +70,9 @@ tags:
   - mana-sink
   - sacrifice-self
   - removal-creature
+  - triggered-ability
+  - activated-ability
+  - spot-removal
 sequence: 300
+inheritedTags:
+  - triggered-ability

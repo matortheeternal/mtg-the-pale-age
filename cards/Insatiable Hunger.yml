@@ -70,4 +70,8 @@ tags:
   - removal-creature
   - sacrifice-outlet
   - sacrifice-outlet-token
+  - activated-ability
+  - repeatable-sacrifice-outlet
+  - sacrifice-outlet-creature
+  - removal-toughness
 sequence: 180

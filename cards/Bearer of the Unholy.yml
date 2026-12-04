@@ -61,5 +61,10 @@ front:
   maxFontSize: ""
   centerText: never
 notes: ""
-tags: []
+tags:
+  - triggered-ability
+  - repeatable-lifegain
+  - lifegain
 sequence: 36
+inheritedTags:
+  - lifegain

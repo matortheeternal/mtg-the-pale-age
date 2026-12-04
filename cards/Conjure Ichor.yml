@@ -66,4 +66,12 @@ tags:
   - discard-outlet
   - rummage
   - restricted-mana
+  - draw
+  - alternative-cost
+  - exile-self
+  - castable-from-graveyard
+  - castable-from-nonhand
 sequence: 74
+inheritedTags:
+  - draw
+  - castable-from-nonhand

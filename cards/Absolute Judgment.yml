@@ -65,5 +65,13 @@ tags:
   - removal-exile
   - removal-creature
   - lifegain
+  - exile-on-resolution
+  - set-life-total
+  - sweeper-one-sided
+  - exile-self
+  - sweeper
 oldBaseName: Absolute Judgement
 sequence: 5
+inheritedTags:
+  - exile-self
+  - sweeper

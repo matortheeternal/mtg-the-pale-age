@@ -66,4 +66,17 @@ tags:
   - gains-pp-counters
   - cheat-death-self
   - mill-each
+  - cheat-death
+  - mill-opponent
+  - mill-self
+  - death-trigger-self
+  - intervening-if-clause
+  - death-trigger
+  - triggered-ability
 sequence: 265
+inheritedTags:
+  - cheat-death
+  - mill-opponent
+  - mill-self
+  - death-trigger
+  - triggered-ability

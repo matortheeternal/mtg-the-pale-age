@@ -82,4 +82,14 @@ tags:
   - lifegain
   - draw
   - hand-neutral
+  - spot-removal
+  - additional-cost
+  - pure-draw
+  - modal
+  - more-expensive-than-mv
+  - removal-creature
+  - regrowth-creature
+  - regrowth
 sequence: 276
+inheritedTags:
+  - regrowth

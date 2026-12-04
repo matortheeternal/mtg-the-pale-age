@@ -65,4 +65,10 @@ tags:
   - draw
   - repeatable-draw
   - activated-ability
+  - repeatable-pp-counters
+  - gains-pp-counters
+  - repeatable-pure-draw
+  - pure-draw
 sequence: 213
+inheritedTags:
+  - pure-draw

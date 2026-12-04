@@ -65,5 +65,25 @@ front:
   otherFrameOptions:
     avoidCoveringDevoid: true
 notes: ""
-tags: []
+tags:
+  - spot-removal
+  - additional-cost
+  - modal
+  - more-expensive-than-mv
+  - burn-any
+  - drain-life
+  - gives-first-strike
+  - burn-creature
+  - burn-planeswalker
+  - burn-player
+  - removal-creature
+  - removal-planeswalker
+  - lifegain
 sequence: 104
+inheritedTags:
+  - burn-creature
+  - burn-planeswalker
+  - burn-player
+  - removal-creature
+  - removal-planeswalker
+  - lifegain

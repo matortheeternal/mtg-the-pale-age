@@ -67,4 +67,11 @@ tags:
   - activated-ability
   - mana-sink
   - bottomless-mana-sink
+  - mana-producer
+  - ramp
+  - sacrifice-self
+  - adds-multiple-mana
 sequence: 258
+inheritedTags:
+  - mana-producer
+  - ramp

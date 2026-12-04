@@ -64,5 +64,10 @@ front:
   maxFontSize: ""
   centerText: never
 notes: ""
-tags: []
+tags:
+  - triggered-ability
+  - repeatable-pp-counters
+  - gives-pp-counters
+  - lifegain
+  - pridemate
 sequence: 114

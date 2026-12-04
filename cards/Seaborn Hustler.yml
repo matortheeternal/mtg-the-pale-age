@@ -69,4 +69,11 @@ tags:
   - mana-rock
   - restricted-mana
   - repeatable-token-generator
+  - mana-producer
+  - ramp
+  - triggered-ability
+  - mill-opponent
 sequence: 286
+inheritedTags:
+  - mana-producer
+  - ramp

@@ -72,4 +72,8 @@ tags:
   - bottomless-mana-sink
   - gives-pp-counters
   - move-counters
+  - repeatable-pp-counters
+  - triggered-ability
 sequence: 211
+keywords:
+  - transfuse

@@ -74,4 +74,12 @@ tags:
   - morbid
   - repeatable-token-generator
   - bottomless-mana-sink
+  - mana-producer
+  - ramp
+  - intervening-if-clause
+  - triggered-ability
 sequence: 9
+inheritedTags:
+  - mana-producer
+  - ramp
+  - triggered-ability

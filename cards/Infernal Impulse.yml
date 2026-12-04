@@ -72,5 +72,16 @@ front:
   maxFontSize: ""
   centerText: never
 notes: ""
-tags: []
+tags:
+  - spot-removal
+  - alternative-cost
+  - removal-destroy
+  - life-loss-matters
+  - removal-creature
+  - overrun
+  - gives-trample
+  - power-boost-to-all
 sequence: 179
+inheritedTags:
+  - gives-trample
+  - power-boost-to-all

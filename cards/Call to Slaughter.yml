@@ -70,4 +70,20 @@ tags:
   - removal-fight
   - repeatable-removal
   - gives-haste
+  - burn-creature
+  - removal-creature
+  - spot-removal
+  - alternative-cost
+  - attack-trigger
+  - repeatable-crime
+  - life-loss-matters
+  - gives-first-strike
+  - attacking-matters
+  - keyword-anthem
+  - reflexive-trigger
+  - triggered-ability
 sequence: 58
+inheritedTags:
+  - burn-creature
+  - removal-creature
+  - triggered-ability

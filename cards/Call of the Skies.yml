@@ -64,4 +64,10 @@ notes: ""
 tags:
   - multiple-bodies
   - evasion
+  - alternative-cost
+  - exile-self
+  - castable-from-graveyard
+  - castable-from-nonhand
 sequence: 57
+inheritedTags:
+  - castable-from-nonhand

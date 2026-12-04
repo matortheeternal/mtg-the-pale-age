@@ -72,5 +72,10 @@ front:
   maxFontSize: ""
   centerText: never
 notes: ""
-tags: []
+tags:
+  - additional-cost
+  - modal
+  - more-expensive-than-mv
+  - freeze-creature
+  - tapper-creature
 sequence: 200

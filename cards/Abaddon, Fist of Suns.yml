@@ -68,4 +68,9 @@ tags:
   - activated-ability
   - mana-sink
   - repeatable-removal
+  - removal-creature
+  - spot-removal
+  - repeatable-crime
 sequence: 2
+inheritedTags:
+  - removal-creature

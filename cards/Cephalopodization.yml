@@ -73,4 +73,9 @@ tags:
   - shapechange
   - removal-creature
   - spot-removal
+  - triggered-ability
+  - pure-draw
+  - draw
 sequence: 61
+inheritedTags:
+  - draw

@@ -68,5 +68,19 @@ front:
   centerText: never
   citationStyle: italic
 notes: ""
-tags: []
+tags:
+  - attack-trigger
+  - repeatable-pure-draw
+  - attacking-matters
+  - keyword-anthem
+  - gives-bloodthirst
+  - triggered-ability
+  - pure-draw
+  - draw
+  - gives-pp-counters
 sequence: 153
+inheritedTags:
+  - triggered-ability
+  - pure-draw
+  - draw
+  - gives-pp-counters

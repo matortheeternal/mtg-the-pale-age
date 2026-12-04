@@ -64,5 +64,16 @@ front:
   maxFontSize: ""
   centerText: never
 notes: ""
-tags: []
+tags:
+  - activated-ability
+  - attacking-matters-self
+  - attack-trigger
+  - repeatable-pure-draw
+  - triggered-ability
+  - pure-draw
+  - draw
 sequence: 87
+inheritedTags:
+  - triggered-ability
+  - pure-draw
+  - draw

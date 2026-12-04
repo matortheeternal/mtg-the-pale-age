@@ -70,4 +70,10 @@ tags:
   - cheaper-than-mv
   - hand-neutral
   - draw
+  - spot-removal
+  - removal-destroy
+  - activate-from-hand
+  - activated-ability
 sequence: 48
+inheritedTags:
+  - activated-ability

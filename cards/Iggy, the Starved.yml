@@ -71,4 +71,7 @@ tags:
   - sacrifice-outlet-creature
   - sacrifice-outlet-artifact
   - sacrifice-outlet-token
+  - activated-ability
+  - protects-self
+  - repeatable-sacrifice-outlet
 sequence: 175

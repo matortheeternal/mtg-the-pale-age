@@ -66,5 +66,9 @@ front:
   otherFrameOptions:
     avoidCoveringDevoid: true
 notes: ""
-tags: []
+tags:
+  - triggered-ability
+  - move-counters
 sequence: 358
+keywords:
+  - transfuse

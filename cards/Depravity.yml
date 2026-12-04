@@ -73,4 +73,12 @@ tags:
   - hand-neutral
   - draw
   - sacrifice-self
+  - activated-ability
+  - pure-draw
+  - death-trigger-self
+  - death-trigger
+  - triggered-ability
 sequence: 85
+inheritedTags:
+  - death-trigger
+  - triggered-ability

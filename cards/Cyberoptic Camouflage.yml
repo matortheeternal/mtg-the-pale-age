@@ -65,4 +65,7 @@ front:
 notes: ""
 tags:
   - protects-creature
+  - triggered-ability
+  - gives-hexproof
+  - gives-ward
 sequence: 81

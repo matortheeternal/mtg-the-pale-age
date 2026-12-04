@@ -64,5 +64,16 @@ front:
   centerText: never
   citationStyle: italic
 notes: ""
-tags: []
+tags:
+  - activated-ability
+  - sacrifice-outlet-artifact
+  - sacrifice-outlet-creature
+  - repeatable-plunder
+  - plunder
+  - repeatable-sacrifice-outlet
+  - draw
 sequence: 274
+inheritedTags:
+  - plunder
+  - repeatable-sacrifice-outlet
+  - draw

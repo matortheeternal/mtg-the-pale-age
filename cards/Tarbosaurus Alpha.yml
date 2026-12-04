@@ -63,4 +63,6 @@ tags:
   - triggered-ability
   - attack-trigger
   - repeatable-token-generator
+  - attacking-matters-self
+  - repeatable-creature-tokens
 sequence: 319

@@ -71,4 +71,7 @@ tags:
   - triggered-ability
   - draw
   - hand-neutral
+  - activated-ability
+  - pure-draw
+  - death-trigger-self
 sequence: 255
