@@ -1,10 +1,5 @@
 front:
   template: magic/M15/Main
-  colors:
-    - char: g
-      name: green
-      sources:
-        normal: true
   colorOverride: []
   name: Enormous Swine
   manaCost:
@@ -20,25 +15,23 @@ front:
     yOffset: 0
   superType: Creature
   subType: Boar
-  flagLeft: ""
-  flagRight: ""
-  power: "0"
-  toughness: "2"
+  flagLeft: ''
+  flagRight: ''
+  power: '0'
+  toughness: '2'
   showPT: true
   rarity: common
   illustrator: Sandra Delgado
   autoCollectorNumber: CG01
-  collectorNumber: ""
-  setCode: ""
-  language: ""
-  legalText: ""
+  collectorNumber: ''
+  setCode: ''
+  language: ''
+  legalText: ''
   showFooterOverrides: false
   faceSymbol: null
-  rulesText: >
-    When ~ enters, create a Morsel token. (It is an artifact with "When you
-    sacrifice this token, gain 1 life.")
-  flavorText: '"Have you heard of the sow the size of three men? They say she gave
-    birth to forty swine in a single night!"'
+  rulesText: |
+    When ~ enters, create a Morsel token. (It's an artifact with "When you sacrifice this token, gain 1 life.")
+  flavorText: '"Have you heard of the sow the size of three men? They say she gave birth to forty swine in a single night!"'
   frame: auto
   artSize: auto
   crownStyle: auto
@@ -54,11 +47,11 @@ front:
   meldStyle: none
   otherFrameOptions:
     avoidCoveringDevoid: true
-  chopTop: ""
-  chopBottom: ""
-  maxFontSize: ""
+  chopTop: ''
+  chopBottom: ''
+  maxFontSize: ''
   centerText: never
-notes: ""
+notes: ''
 tags:
   - lifegain
   - triggered-ability

@@ -1,19 +1,12 @@
 front:
   template: magic/M15/Main
-  colors:
-    - char: u
-      name: blue
-      sources:
-        normal: true
-    - char: r
-      name: red
-      sources:
-        normal: true
   colorOverride: []
+  faceSymbol: null
   name: Brine Muncher
   manaCost:
     __type: ManaCost
     symbols: 1UR
+  alias: null
   artImage:
     __type: image
     width: 1920
@@ -24,27 +17,27 @@ front:
     yOffset: 376
   superType: Creature
   subType: Beast
-  flagLeft: ""
-  flagRight: ""
-  power: "2"
-  toughness: "3"
+  rulesText: '{U}{R}: ~ gets +1/+1 until end of turn. If mana from an Ichor was spent to activate this ability, it gets +2/+2 until end of turn instead.'
+  flavorText: |-
+    After supplying the subject with a hundred liters of ichor, it has reached a new record size. Now it could eat an entire city in a single bite.
+    —Experiment log, day 23
+  watermark: null
+  flagLeft: ''
+  flagRight: ''
+  power: '2'
+  toughness: '3'
   showPT: true
   rarity: common
   illustrator: A. Shipwright
+  designer: ''
   autoCollectorNumber: CZ02
-  collectorNumber: ""
-  setCode: ""
-  language: ""
-  legalText: ""
+  collectorNumber: ''
+  setCode: ''
+  language: ''
+  footnote: ''
+  legalText: ''
   showFooterOverrides: false
-  faceSymbol: null
-  rulesText: "{U}{R}: ~ gets +1/+1 until end of turn. If mana from an Ichor was
-    spent to activate this ability, it gets +2/+2 until end of turn instead."
-  flavorText: >-
-    After supplying the subject with a hundred liters of ichor, it has reached a
-    new record size. Now it could eat an entire city in a single bite.
-
-    —Experiment log, day 23
+  cardStamp: autodetect
   frame: auto
   artSize: auto
   crownStyle: auto
@@ -60,11 +53,15 @@ front:
   meldStyle: none
   otherFrameOptions:
     avoidCoveringDevoid: true
-  chopTop: "3"
-  chopBottom: "2"
-  maxFontSize: ""
+  borderColor: auto
+  symbolOrder: standard
+  chopTop: '3'
+  chopBottom: '2'
+  maxFontSize: ''
   centerText: never
-notes: ""
+  citationStyle: italic
+  commonSymbolStyle: standard
+notes: ''
 tags:
   - mana-sink
   - activated-ability
@@ -74,3 +71,6 @@ tags:
   - synergy-ichor
   - mana-spent-matters
 sequence: 49
+ignoredInspections:
+  - '["shade-pump","front","rulesText",["{U}{R}: ~ gets +1/+1 until end of turn. If mana from an Ichor was spent to activate this ability, it gets +2/+2 until end of turn instead.",8,39,0,1]]'
+  - '["shade-pump","front","rulesText",["{U}{R}: ~ gets +1/+1 until end of turn. If mana from an Ichor was spent to activate this ability, it gets +2/+2 until end of turn instead.",40,138,0,1]]'

@@ -1,10 +1,5 @@
 front:
   template: magic/M15/Main
-  colors:
-    - char: u
-      name: blue
-      sources:
-        normal: true
   colorOverride: []
   faceSymbol: null
   name: Gelatinous Researcher
@@ -21,26 +16,23 @@ front:
     yOffset: 23
   superType: Creature
   subType: Ooze Scientist
-  rulesText: >-
+  rulesText: |-
     {U}, {T}: Move a counter from target creature onto ~.
 
-
-    {T}, Remove a counter from ~: Create an Ichor token.  (It is an artifact
-    with "{T}: Add one mana of any color. Spend this mana only to activate
-    abilities.")
+    {T}, Remove a counter from ~: Create an Ichor token. (It's an artifact with "{T}: Add one mana of any color. Spend this mana only to activate abilities.")
   flavorText: null
-  flagLeft: ""
-  flagRight: ""
-  power: "1"
-  toughness: "4"
+  flagLeft: ''
+  flagRight: ''
+  power: '1'
+  toughness: '4'
   showPT: true
   rarity: uncommon
   illustrator: Atramentum
   autoCollectorNumber: UU06
-  collectorNumber: ""
-  setCode: ""
-  language: ""
-  legalText: ""
+  collectorNumber: ''
+  setCode: ''
+  language: ''
+  legalText: ''
   showFooterOverrides: false
   frame: auto
   artSize: auto
@@ -57,12 +49,12 @@ front:
   meldStyle: none
   otherFrameOptions:
     avoidCoveringDevoid: true
-  chopTop: ""
-  chopBottom: ""
-  maxFontSize: ""
+  chopTop: ''
+  chopBottom: ''
+  maxFontSize: ''
   centerText: never
   citationStyle: italic
-notes: ""
+notes: ''
 tags:
   - move-counters
   - mana-rock

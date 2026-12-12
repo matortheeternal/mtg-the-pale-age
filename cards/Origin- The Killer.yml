@@ -1,20 +1,7 @@
 front:
   template: auto
-  colors:
-    - char: u
-      name: blue
-      sources:
-        normal: true
-    - char: b
-      name: black
-      sources:
-        normal: true
-    - char: r
-      name: red
-      sources:
-        normal: true
   colorOverride: []
-  name: "Origin: The Killer"
+  name: 'Origin: The Killer'
   manaCost:
     __type: ManaCost
     symbols: 1UBR
@@ -28,21 +15,21 @@ front:
     yOffset: 0
   superType: Enchantment Creature
   subType: Demon Saga
-  power: "5"
-  toughness: "5"
+  power: '5'
+  toughness: '5'
   showPT: true
   rarity: rare
   illustrator: Samuel Araya
   autoCollectorNumber: RZ12
-  collectorNumber: ""
-  setCode: ""
-  language: ""
-  legalText: ""
+  collectorNumber: ''
+  setCode: ''
+  language: ''
+  legalText: ''
   showFooterOverrides: false
   preText: null
   postText: Deathtouch
   rulesText: |-
-    I - Draw five cards, then discard five cards.
+    I - Look at the top six cards of your library. Put one into your hand, and the rest into your graveyard.
 
     II - You may put a planeswalker card from your hand onto the battlefield.
 
@@ -52,22 +39,23 @@ front:
   flavorText: null
   crownStyle: auto
   ubStyle: auto
-  chopTop: ""
-  chopBottom: ""
-  maxFontSize: ""
+  chopTop: ''
+  chopBottom: ''
+  maxFontSize: ''
   centerText: never
   symbolOrder: standard
   citationStyle: italic
   commonSymbolStyle: standard
-notes: ""
+  designer: ''
+  footnote: ''
+  cardStamp: autodetect
+notes: ''
 tags:
   - spot-removal
   - removal-destroy
   - removal-creature
-  - loot
-  - discard-outlet
-  - draw
+  - mulch
+  - mill-self
 sequence: 243
 inheritedTags:
-  - discard-outlet
-  - draw
+  - mill-self

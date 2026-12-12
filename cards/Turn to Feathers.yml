@@ -1,15 +1,12 @@
 front:
   template: magic/M15/Main
-  colors:
-    - char: u
-      name: blue
-      sources:
-        normal: true
   colorOverride: []
+  faceSymbol: null
   name: Turn to Feathers
   manaCost:
     __type: ManaCost
     symbols: 2UU
+  alias: null
   artImage:
     __type: image
     width: 1147
@@ -19,33 +16,29 @@ front:
     xOffset: 0
     yOffset: 212
   superType: Instant
-  subType: ""
-  flagLeft: ""
-  flagRight: ""
-  power: ""
-  toughness: ""
-  showPT: ""
+  subType: ''
+  rulesText: |-
+    Counter target creature spell. Choose one —
+    - Create X 1/1 blue Bird creature tokens with flying, where X is that spell's power.
+    - Put X +1/+1 counters on target creature, where X is that spell's toughness.
+  flavorText: null
+  watermark: null
+  flagLeft: ''
+  flagRight: ''
+  power: ''
+  toughness: ''
+  showPT: ''
   rarity: rare
   illustrator: Sam Hogg
+  designer: ''
   autoCollectorNumber: RU08
-  collectorNumber: ""
-  setCode: ""
-  language: ""
-  legalText: ""
+  collectorNumber: ''
+  setCode: ''
+  language: ''
+  footnote: ''
+  legalText: ''
   showFooterOverrides: false
-  rulesText: >-
-    Counter target creature spell. Choose one:
-
-    - Create X 1/1 blue Bird creature tokens with flying, where X is that
-    spell's power.
-
-    - Put X +1/+1 counters on target creature, where X is that spell's
-    toughness.
-  flavorText: null
-  chopTop: ""
-  chopBottom: ""
-  maxFontSize: "17.5"
-  centerText: never
+  cardStamp: autodetect
   frame: auto
   artSize: auto
   crownStyle: auto
@@ -61,7 +54,15 @@ front:
   meldStyle: none
   otherFrameOptions:
     avoidCoveringDevoid: true
-notes: ""
+  borderColor: auto
+  symbolOrder: standard
+  chopTop: ''
+  chopBottom: ''
+  maxFontSize: '17.5'
+  centerText: never
+  citationStyle: italic
+  commonSymbolStyle: standard
+notes: ''
 tags:
   - counterspell
   - multiple-bodies

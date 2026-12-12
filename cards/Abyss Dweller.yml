@@ -1,15 +1,12 @@
 front:
   template: magic/M15/Main
-  colors:
-    - char: u
-      name: blue
-      sources:
-        normal: true
   colorOverride: []
+  faceSymbol: null
   name: Abyss Dweller
   manaCost:
     __type: ManaCost
     symbols: 2UU
+  alias: null
   artImage:
     __type: image
     width: 3298
@@ -20,29 +17,28 @@ front:
     yOffset: 1769
   superType: Creature
   subType: Fish Horror
-  flagLeft: ""
-  flagRight: ""
-  power: "3"
-  toughness: "4"
+  rulesText: |-
+    At the beginning of each end step, if a creature died this turn, create an Ichor token. (It's an artifact with "{T}: Add one mana of any color. Spend this mana only to activate abilities.")
+
+    {6}, Exile a card from your graveyard: Create a token copy of ~, except it loses all abilities.
+  flavorText: What lives in the depths evades any attempt at understanding.
+  watermark: null
+  flagLeft: ''
+  flagRight: ''
+  power: '3'
+  toughness: '4'
   showPT: true
   rarity: uncommon
   illustrator: Abelardo
+  designer: ''
   autoCollectorNumber: UU08
-  collectorNumber: ""
-  setCode: ""
-  language: ""
-  legalText: ""
+  collectorNumber: ''
+  setCode: ''
+  language: ''
+  footnote: ''
+  legalText: ''
   showFooterOverrides: false
-  faceSymbol: null
-  rulesText: >-
-    At the beginning of each end step, if a creature died this turn, create an
-    ichor token. (They are artifacts with "{T}: Add one mana of any color. Spend
-    this mana only to activate abilities.")
-
-
-    {6}, Exile a card from your graveyard: Create a token copy of ~, except it
-    loses all abilities.
-  flavorText: What lives in the depths evades any attempt at understanding.
+  cardStamp: autodetect
   frame: auto
   artSize: auto
   crownStyle: auto
@@ -58,11 +54,15 @@ front:
   meldStyle: none
   otherFrameOptions:
     avoidCoveringDevoid: true
-  chopTop: "2"
-  chopBottom: ""
-  maxFontSize: ""
+  borderColor: auto
+  symbolOrder: standard
+  chopTop: '2'
+  chopBottom: ''
+  maxFontSize: ''
   centerText: never
-notes: ""
+  citationStyle: italic
+  commonSymbolStyle: standard
+notes: ''
 tags:
   - restricted-mana
   - mana-rock

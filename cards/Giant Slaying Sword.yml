@@ -1,15 +1,12 @@
 front:
   template: magic/M15/Main
-  colors:
-    - char: w
-      name: white
-      sources:
-        normal: true
   colorOverride: []
+  faceSymbol: null
   name: Giant Slaying Sword
   manaCost:
     __type: ManaCost
     symbols: 3W
+  alias: null
   artImage:
     __type: image
     width: 1920
@@ -20,20 +17,6 @@ front:
     yOffset: 542
   superType: Artifact
   subType: Equipment
-  flagLeft: ""
-  flagRight: ""
-  power: ""
-  toughness: ""
-  showPT: ""
-  rarity: uncommon
-  illustrator: A Shiipwright
-  autoCollectorNumber: UW14
-  collectorNumber: ""
-  setCode: ""
-  language: ""
-  legalText: ""
-  showFooterOverrides: false
-  faceSymbol: null
   rulesText: |-
     When ~ enters, destroy target creature with power 4 or greater.
 
@@ -41,6 +24,23 @@ front:
 
     Equip {5}
   flavorText: A big sword for solving big problems.
+  watermark: null
+  flagLeft: ''
+  flagRight: ''
+  power: ''
+  toughness: ''
+  showPT: ''
+  rarity: uncommon
+  illustrator: A Shiipwright
+  designer: ''
+  autoCollectorNumber: UW14
+  collectorNumber: ''
+  setCode: ''
+  language: ''
+  footnote: ''
+  legalText: ''
+  showFooterOverrides: false
+  cardStamp: autodetect
   frame: auto
   artSize: auto
   crownStyle: auto
@@ -56,11 +56,15 @@ front:
   meldStyle: none
   otherFrameOptions:
     avoidCoveringDevoid: true
-  chopTop: "5"
-  chopBottom: "5"
-  maxFontSize: ""
+  borderColor: auto
+  symbolOrder: standard
+  chopTop: '5'
+  chopBottom: '5'
+  maxFontSize: ''
   centerText: never
-notes: ""
+  citationStyle: italic
+  commonSymbolStyle: standard
+notes: ''
 tags:
   - removal
   - removal-creature
@@ -71,3 +75,5 @@ tags:
   - triggered-ability
   - gives-reach
 sequence: 146
+ignoredInspections:
+  - '["keyword-reach","front","rulesText",["Equipped creature gets +3/+3 and has reach.",0,43,0,1]]'

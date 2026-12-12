@@ -1,19 +1,12 @@
 front:
   template: magic/M15/Main
-  colors:
-    - char: w
-      name: white
-      sources:
-        normal: true
-    - char: r
-      name: red
-      sources:
-        normal: true
   colorOverride: []
+  faceSymbol: null
   name: Adja and Danica
   manaCost:
     __type: ManaCost
     symbols: RW
+  alias: null
   artImage:
     __type: image
     width: 2275
@@ -24,31 +17,28 @@ front:
     yOffset: 80
   superType: Legendary Creature
   subType: Human Artificer Pilot
-  flagLeft: ""
-  flagRight: ""
-  power: "2"
-  toughness: "2"
+  rulesText: |
+    Haste, vigilance
+
+    {T}: Target Vehicle becomes crewed, gets +1/+1, and gains haste until end of turn.
+  flavorText: A dynamite duo from the sticks. One can ride anything that moves and the other can supercharge any machine.
+  watermark: null
+  flagLeft: ''
+  flagRight: ''
+  power: '2'
+  toughness: '2'
   showPT: true
   rarity: rare
   illustrator: Jan Wessbecher
+  designer: ''
   autoCollectorNumber: RZ01
-  collectorNumber: ""
-  setCode: ""
-  language: ""
-  legalText: ""
+  collectorNumber: ''
+  setCode: ''
+  language: ''
+  footnote: ''
+  legalText: ''
   showFooterOverrides: false
-  rulesText: >
-    Haste, vigilance
-
-
-    {T}: Target vehicle becomes crewed, gets +1/+1, and gains haste until end of
-    turn.
-  flavorText: A dynamite duo from the sticks. One can ride anything that moves and
-    the other can supercharge any machine.
-  chopTop: ""
-  chopBottom: ""
-  maxFontSize: ""
-  centerText: never
+  cardStamp: autodetect
   frame: auto
   artSize: auto
   crownStyle: auto
@@ -64,7 +54,15 @@ front:
   meldStyle: none
   otherFrameOptions:
     avoidCoveringDevoid: true
-notes: ""
+  borderColor: auto
+  symbolOrder: standard
+  chopTop: ''
+  chopBottom: ''
+  maxFontSize: ''
+  centerText: never
+  citationStyle: italic
+  commonSymbolStyle: standard
+notes: ''
 tags:
   - activated-ability
 sequence: 15

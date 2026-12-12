@@ -1,10 +1,5 @@
 front:
   template: magic/M15/Main
-  colors:
-    - char: u
-      name: blue
-      sources:
-        normal: true
   colorOverride: []
   faceSymbol: null
   name: Seaborn Hustler
@@ -21,26 +16,23 @@ front:
     yOffset: 120
   superType: Creature
   subType: Human Pirate
-  rulesText: >-
+  rulesText: |-
     Devoid (This card has no color.)
 
-
-    Whenever ~ deals combat damage to a player, that player mills that many
-    cards and you create an Ichor token. (It is an artifact with "{T}: Add one
-    mana of any color. Spend this mana only to activate abilities.")
+    Whenever ~ deals combat damage to a player, that player mills that many cards and you create an Ichor token. (It's an artifact with "{T}: Add one mana of any color. Spend this mana only to activate abilities.")
   flavorText: '"Arr, ye be giving me all yer precious belongings now, me hearty."'
-  flagLeft: ""
-  flagRight: ""
-  power: "2"
-  toughness: "3"
+  flagLeft: ''
+  flagRight: ''
+  power: '2'
+  toughness: '3'
   showPT: true
   rarity: common
   illustrator: Roberto Ricci
   autoCollectorNumber: CU04
-  collectorNumber: ""
-  setCode: ""
-  language: ""
-  legalText: ""
+  collectorNumber: ''
+  setCode: ''
+  language: ''
+  legalText: ''
   showFooterOverrides: false
   frame: devoid
   artSize: auto
@@ -57,12 +49,12 @@ front:
   meldStyle: none
   otherFrameOptions:
     avoidCoveringDevoid: true
-  chopTop: ""
-  chopBottom: ""
-  maxFontSize: ""
+  chopTop: ''
+  chopBottom: ''
+  maxFontSize: ''
   centerText: never
   citationStyle: italic
-notes: ""
+notes: ''
 tags:
   - mill
   - mill-self

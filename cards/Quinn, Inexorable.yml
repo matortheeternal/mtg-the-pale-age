@@ -1,15 +1,12 @@
 front:
   template: magic/M15/Main
-  colors:
-    - char: w
-      name: white
-      sources:
-        normal: true
   colorOverride: []
+  faceSymbol: null
   name: Quinn, Inexorable
   manaCost:
     __type: ManaCost
     symbols: 2WW
+  alias: null
   artImage:
     __type: image
     width: 1500
@@ -20,37 +17,32 @@ front:
     yOffset: 31
   superType: Legendary Creature
   subType: Human Warrior
-  flagLeft: ""
-  flagRight: ""
-  power: "2"
-  toughness: "2"
-  showPT: true
-  rarity: rare
-  illustrator: Eduardo Aragao
-  autoCollectorNumber: RW02
-  collectorNumber: ""
-  setCode: ""
-  language: ""
-  legalText: ""
-  showFooterOverrides: false
-  rulesText: >-
+  rulesText: |-
     Devoid (This card has no color.)
-
 
     Vigilance, first strike
 
+    When @ enters, destroy target nonland permanent. Its controller investigates. (To investigate, create a Clue token. It’s an artifact with “{2}, Sacrifice this token: Draw a card.”)
 
-    When @ enters, destroy target nonland permanent. Its controller
-    investigates. (To investigate, create a Clue token. It’s an artifact with
-    “{2}, Sacrifice this token: Draw a card.”)
-
-
-    @ saddles mounts and crews vehicles as though her power was 4 greater.
+    @ saddles Mounts and crews Vehicles as though her power was 4 greater.
   flavorText: null
-  chopTop: ""
-  chopBottom: ""
-  maxFontSize: ""
-  centerText: never
+  watermark: null
+  flagLeft: ''
+  flagRight: ''
+  power: '2'
+  toughness: '2'
+  showPT: true
+  rarity: rare
+  illustrator: Eduardo Aragao
+  designer: ''
+  autoCollectorNumber: RW02
+  collectorNumber: ''
+  setCode: ''
+  language: ''
+  footnote: ''
+  legalText: ''
+  showFooterOverrides: false
+  cardStamp: autodetect
   frame: devoid
   artSize: auto
   crownStyle: auto
@@ -66,7 +58,15 @@ front:
   meldStyle: none
   otherFrameOptions:
     avoidCoveringDevoid: true
-notes: ""
+  borderColor: auto
+  symbolOrder: standard
+  chopTop: ''
+  chopBottom: ''
+  maxFontSize: ''
+  centerText: never
+  citationStyle: italic
+  commonSymbolStyle: standard
+notes: ''
 tags:
   - removal
   - removal-nonland

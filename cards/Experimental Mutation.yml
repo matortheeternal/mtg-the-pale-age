@@ -1,19 +1,12 @@
 front:
   template: magic/M15/Main
-  colors:
-    - char: u
-      name: blue
-      sources:
-        normal: true
-    - char: g
-      name: green
-      sources:
-        normal: true
   colorOverride: []
+  faceSymbol: null
   name: Experimental Mutation
   manaCost:
     __type: ManaCost
     symbols: GU
+  alias: null
   artImage:
     __type: image
     width: 900
@@ -23,37 +16,32 @@ front:
     xOffset: 15
     yOffset: 54
   superType: Instant
-  subType: ""
-  flagLeft: ""
-  flagRight: ""
-  power: ""
-  toughness: ""
-  showPT: ""
-  rarity: rare
-  illustrator: Bernard Dumaine
-  autoCollectorNumber: RZ16
-  collectorNumber: ""
-  setCode: ""
-  language: ""
-  legalText: ""
-  showFooterOverrides: false
-  rulesText: >-
+  subType: ''
+  rulesText: |-
     Escalate {2} (Pay this cost for each mode chosen beyond the first.)
 
-
     Choose one or more —
-
     - Put two +1/+1 counters on target permanent.
-
-    - Move any number of counters from target permanent onto another target
-    permanent with the same controller.
-
+    - Move any number of counters from target permanent onto another target permanent with the same controller.
     - Return target nonland permanent to its owner's hand.
   flavorText: null
-  chopTop: ""
-  chopBottom: ""
-  maxFontSize: ""
-  centerText: never
+  watermark: null
+  flagLeft: ''
+  flagRight: ''
+  power: ''
+  toughness: ''
+  showPT: ''
+  rarity: rare
+  illustrator: Bernard Dumaine
+  designer: ''
+  autoCollectorNumber: RZ16
+  collectorNumber: ''
+  setCode: ''
+  language: ''
+  footnote: ''
+  legalText: ''
+  showFooterOverrides: false
+  cardStamp: autodetect
   frame: auto
   artSize: auto
   crownStyle: auto
@@ -69,7 +57,15 @@ front:
   meldStyle: none
   otherFrameOptions:
     avoidCoveringDevoid: true
-notes: ""
+  borderColor: auto
+  symbolOrder: standard
+  chopTop: ''
+  chopBottom: ''
+  maxFontSize: ''
+  centerText: never
+  citationStyle: italic
+  commonSymbolStyle: standard
+notes: ''
 tags:
   - spot-removal
   - additional-cost
@@ -89,3 +85,5 @@ inheritedTags:
   - removal-creature
   - removal-enchantment
   - removal-planeswalker
+ignoredInspections:
+  - '["keyword-escalate","front","rulesText",["Escalate {2} (Pay this cost for each mode chosen beyond the first.)",0,12,0,1]]'

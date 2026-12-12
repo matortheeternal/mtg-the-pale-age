@@ -1,10 +1,5 @@
 front:
-  template: magic/M20/Token
-  colors:
-    - char: b
-      name: black
-      sources:
-        override: true
+  template: magic/M15/Land
   colorOverride:
     - b
   name: Swamp
@@ -18,34 +13,27 @@ front:
     yOffset: 13
   superType: Basic Land
   subType: Swamp
-  rulesText: ""
+  rulesText: ''
   flavorText: null
-  power: ""
-  toughness: ""
-  showPT: ""
   rarity: land
   illustrator: M. Grant Kellermeyer
+  designer: ''
   autoCollectorNumber: L05
-  collectorNumber: ""
-  setCode: ""
-  language: ""
-  legalText: ""
+  collectorNumber: ''
+  setCode: ''
+  language: ''
+  footnote: ''
+  legalText: ''
   showFooterOverrides: false
-  frame: normal
-  crownStyle: auto
-  nyxStyle: auto
-  vehicleStyle: auto
-  snowStyle: auto
-  hybridStyle: []
-  hybridBlendStyle: grey
-  otherFrameOptions:
-    avoidCoveringDevoid: true
-  chopTop: ""
-  chopBottom: ""
-  maxFontSize: ""
+  cardStamp: autodetect
+  frame: auto
+  chopTop: ''
+  chopBottom: ''
+  maxFontSize: ''
   centerText: never
   citationStyle: italic
-notes: ""
+  commonSymbolStyle: standard
+notes: ''
 tags: []
 dirty: true
 sequence: 313

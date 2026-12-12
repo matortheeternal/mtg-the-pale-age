@@ -1,15 +1,12 @@
 front:
   template: magic/M15/Main
-  colors:
-    - char: w
-      name: white
-      sources:
-        normal: true
   colorOverride: []
+  faceSymbol: null
   name: Bearer of the Unholy
   manaCost:
     __type: ManaCost
     symbols: 1WW
+  alias: null
   artImage:
     __type: image
     width: 1920
@@ -20,27 +17,30 @@ front:
     yOffset: 639
   superType: Creature
   subType: Human Cleric
-  flagLeft: ""
-  flagRight: ""
-  power: "2"
-  toughness: "2"
-  showPT: true
-  rarity: uncommon
-  illustrator: A. Shipwright
-  autoCollectorNumber: UW04
-  collectorNumber: ""
-  setCode: ""
-  language: ""
-  legalText: ""
-  showFooterOverrides: false
-  faceSymbol: null
   rulesText: |-
     Flash
 
     First strike, vigilance, lifelink
 
-    When ~ enters, you may attach target equipment you control to ~.
+    When ~ enters, you may attach target Equipment you control to ~.
   flavorText: It takes special training and a holy demeanor to wield a cursed blade.
+  watermark: null
+  flagLeft: ''
+  flagRight: ''
+  power: '2'
+  toughness: '2'
+  showPT: true
+  rarity: uncommon
+  illustrator: A. Shipwright
+  designer: ''
+  autoCollectorNumber: UW04
+  collectorNumber: ''
+  setCode: ''
+  language: ''
+  footnote: ''
+  legalText: ''
+  showFooterOverrides: false
+  cardStamp: autodetect
   frame: auto
   artSize: auto
   crownStyle: auto
@@ -56,11 +56,15 @@ front:
   meldStyle: none
   otherFrameOptions:
     avoidCoveringDevoid: true
-  chopTop: "2"
-  chopBottom: ""
-  maxFontSize: ""
+  borderColor: auto
+  symbolOrder: standard
+  chopTop: '2'
+  chopBottom: ''
+  maxFontSize: ''
   centerText: never
-notes: ""
+  citationStyle: italic
+  commonSymbolStyle: standard
+notes: ''
 tags:
   - triggered-ability
   - repeatable-lifegain

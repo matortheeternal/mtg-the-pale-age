@@ -1,15 +1,12 @@
 front:
   template: magic/M15/Main
-  colors:
-    - char: g
-      name: green
-      sources:
-        normal: true
   colorOverride: []
+  faceSymbol: null
   name: Iggy, the Starved
   manaCost:
     __type: ManaCost
     symbols: 2G
+  alias: null
   artImage:
     __type: image
     width: 1440
@@ -20,31 +17,32 @@ front:
     yOffset: 573
   superType: Legendary Creature
   subType: Dinosaur
-  flagLeft: ""
-  flagRight: ""
-  power: "6"
-  toughness: "6"
-  showPT: true
-  rarity: rare
-  illustrator: Steve White
-  autoCollectorNumber: RG03
-  collectorNumber: ""
-  setCode: ""
-  language: ""
-  legalText: ""
-  showFooterOverrides: false
-  faceSymbol: null
   rulesText: |-
     Haste
 
     Ward—Sacrifice a nonland permanent.
 
-    @ enters with three hunger counters on it.
+    @ enters tapped with two stun counters on it.
 
-    @ cannot attack or block while it has a hunger counter.
-
-    Sacrifice a nonland permanent: Remove a counter from @.
+    Sacrifice a nonland permanent: Untap @.
   flavorText: null
+  watermark: null
+  flagLeft: ''
+  flagRight: ''
+  power: '6'
+  toughness: '6'
+  showPT: true
+  rarity: rare
+  illustrator: Steve White
+  designer: ''
+  autoCollectorNumber: RG03
+  collectorNumber: ''
+  setCode: ''
+  language: ''
+  footnote: ''
+  legalText: ''
+  showFooterOverrides: false
+  cardStamp: autodetect
   frame: auto
   artSize: auto
   crownStyle: auto
@@ -60,12 +58,15 @@ front:
   meldStyle: none
   otherFrameOptions:
     avoidCoveringDevoid: true
-  chopTop: ""
-  chopBottom: "2"
-  maxFontSize: ""
+  borderColor: auto
+  symbolOrder: standard
+  chopTop: ''
+  chopBottom: '2'
+  maxFontSize: ''
   centerText: never
   citationStyle: italic
-notes: ""
+  commonSymbolStyle: standard
+notes: ''
 tags:
   - sacrifice-outlet
   - sacrifice-outlet-creature

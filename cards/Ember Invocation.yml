@@ -1,19 +1,12 @@
 front:
   template: magic/M15/Main
-  colors:
-    - char: w
-      name: white
-      sources:
-        normal: true
-    - char: r
-      name: red
-      sources:
-        normal: true
   colorOverride: []
+  faceSymbol: null
   name: Ember Invocation
   manaCost:
     __type: ManaCost
     symbols: RW
+  alias: null
   artImage:
     __type: image
     width: 1920
@@ -23,32 +16,32 @@ front:
     xOffset: 159
     yOffset: 538
   superType: Instant
-  subType: ""
-  flagLeft: ""
-  flagRight: ""
-  power: ""
-  toughness: ""
-  showPT: ""
-  rarity: rare
-  illustrator: A. Shipwright
-  autoCollectorNumber: RZ14
-  collectorNumber: ""
-  setCode: ""
-  language: ""
-  legalText: ""
-  showFooterOverrides: false
+  subType: ''
   rulesText: |-
     Escalate {2} (Pay this cost for each mode chosen beyond the first.)
 
     Choose one or more —
-    - Target vehicle becomes crewed.
+    - Target Vehicle becomes crewed.
     - ~ deals 2 damage to any target and you gain 2 life.
     - Target creature gets +1/+1 and gains first strike until end of turn.
   flavorText: null
-  chopTop: ""
-  chopBottom: ""
-  maxFontSize: ""
-  centerText: never
+  watermark: null
+  flagLeft: ''
+  flagRight: ''
+  power: ''
+  toughness: ''
+  showPT: ''
+  rarity: rare
+  illustrator: A. Shipwright
+  designer: ''
+  autoCollectorNumber: RZ14
+  collectorNumber: ''
+  setCode: ''
+  language: ''
+  footnote: ''
+  legalText: ''
+  showFooterOverrides: false
+  cardStamp: autodetect
   frame: auto
   artSize: auto
   crownStyle: auto
@@ -64,7 +57,15 @@ front:
   meldStyle: none
   otherFrameOptions:
     avoidCoveringDevoid: true
-notes: ""
+  borderColor: auto
+  symbolOrder: standard
+  chopTop: ''
+  chopBottom: ''
+  maxFontSize: ''
+  centerText: never
+  citationStyle: italic
+  commonSymbolStyle: standard
+notes: ''
 tags:
   - spot-removal
   - additional-cost

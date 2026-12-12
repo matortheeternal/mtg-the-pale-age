@@ -1,16 +1,12 @@
 front:
   template: magic/M15/Main
-  colors:
-    - char: b
-      name: black
-      sources:
-        normal: true
   colorOverride: []
   faceSymbol: null
   name: Nibble
   manaCost:
     __type: ManaCost
     symbols: 2BB
+  alias: null
   artImage:
     __type: image
     width: 800
@@ -20,25 +16,26 @@ front:
     xOffset: 0
     yOffset: 440
   superType: Instant
-  subType: ""
-  rulesText: Destroy target creature. Create a number of morsel tokens equal to
-    half that creature's toughness, rounded up. (They are artifact tokens with
-    "When you sacrifice this token, you gain 1 life.")
+  subType: ''
+  rulesText: Destroy target creature. Create a number of Morsel tokens equal to half that creature's toughness, rounded up. (They are artifacts with "When you sacrifice this token, gain 1 life.")
   flavorText: The hands take everything from you. Your hair, your eyes, even your heart.
   watermark: null
-  flagLeft: ""
-  flagRight: ""
-  power: ""
-  toughness: ""
+  flagLeft: ''
+  flagRight: ''
+  power: ''
+  toughness: ''
   showPT: false
   rarity: common
   illustrator: Paperobott
+  designer: ''
   autoCollectorNumber: CB18
-  collectorNumber: ""
-  setCode: ""
-  language: ""
-  legalText: ""
+  collectorNumber: ''
+  setCode: ''
+  language: ''
+  footnote: ''
+  legalText: ''
   showFooterOverrides: false
+  cardStamp: autodetect
   frame: auto
   artSize: auto
   crownStyle: auto
@@ -54,12 +51,15 @@ front:
   meldStyle: none
   otherFrameOptions:
     avoidCoveringDevoid: true
-  chopTop: ""
-  chopBottom: ""
-  maxFontSize: ""
+  borderColor: auto
+  symbolOrder: standard
+  chopTop: ''
+  chopBottom: ''
+  maxFontSize: ''
   centerText: never
   citationStyle: italic
-notes: ""
+  commonSymbolStyle: standard
+notes: ''
 tags:
   - lifegain
   - remove-counters

@@ -1,15 +1,12 @@
 front:
   template: magic/M15/Main
-  colors:
-    - char: w
-      name: white
-      sources:
-        normal: true
   colorOverride: []
+  faceSymbol: null
   name: Exaltation
   manaCost:
     __type: ManaCost
     symbols: 2WWW
+  alias: null
   artImage:
     __type: image
     width: 600
@@ -19,31 +16,31 @@ front:
     xOffset: 49
     yOffset: 123
   superType: Enchantment
-  subType: ""
-  flagLeft: ""
-  flagRight: ""
-  power: ""
-  toughness: ""
-  showPT: ""
-  rarity: mythic
-  illustrator: Gustave Dore
-  autoCollectorNumber: MW02
-  collectorNumber: ""
-  setCode: ""
-  language: ""
-  legalText: ""
-  showFooterOverrides: false
-  faceSymbol: null
-  rulesText: >-
+  subType: ''
+  rulesText: |-
     Devoid (This card has no color.)
-
 
     When ~ enters, gain 5 life.
 
-
-    Whenever you gain life, distribute that many +1/+1 counters among creatures
-    you control. This ability triggers only once each turn.
+    Whenever you gain life, distribute that many +1/+1 counters among creatures you control. This ability triggers only once each turn.
   flavorText: null
+  watermark: null
+  flagLeft: ''
+  flagRight: ''
+  power: ''
+  toughness: ''
+  showPT: ''
+  rarity: mythic
+  illustrator: Gustave Dore
+  designer: ''
+  autoCollectorNumber: MW02
+  collectorNumber: ''
+  setCode: ''
+  language: ''
+  footnote: ''
+  legalText: ''
+  showFooterOverrides: false
+  cardStamp: autodetect
   frame: devoid
   artSize: auto
   crownStyle: auto
@@ -59,11 +56,15 @@ front:
   meldStyle: none
   otherFrameOptions:
     avoidCoveringDevoid: true
-  chopTop: ""
-  chopBottom: ""
-  maxFontSize: ""
+  borderColor: auto
+  symbolOrder: standard
+  chopTop: ''
+  chopBottom: ''
+  maxFontSize: ''
   centerText: never
-notes: ""
+  citationStyle: italic
+  commonSymbolStyle: standard
+notes: ''
 tags:
   - triggered-ability
   - repeatable-pp-counters

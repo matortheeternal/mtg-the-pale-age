@@ -1,14 +1,5 @@
 front:
   template: auto
-  colors:
-    - char: w
-      name: white
-      sources:
-        normal: true
-    - char: u
-      name: blue
-      sources:
-        normal: true
   colorOverride: []
   name: Zai, Well of Knowledge
   manaCost:
@@ -24,7 +15,7 @@ front:
     yOffset: 4
   superType: Legendary Creature
   subType: Sphinx
-  rulesText: |-
+  rulesText: |
     Ward—Exile four cards from your graveyard.
 
     Flying
@@ -34,16 +25,16 @@ front:
     @'s power is equal to the number of cards you own in exile.
   flavorText: null
   watermark: null
-  power: "*"
-  toughness: "7"
+  power: '*'
+  toughness: '7'
   showPT: true
   rarity: mythic
   illustrator: Nico Delort
   autoCollectorNumber: MZ06
-  collectorNumber: ""
-  setCode: ""
-  language: ""
-  legalText: ""
+  collectorNumber: ''
+  setCode: ''
+  language: ''
+  legalText: ''
   showFooterOverrides: false
   frame: auto
   artSize: auto
@@ -58,16 +49,16 @@ front:
   borderColor: null
   nameFont: auto
   symbolOrder: standard
-  chopTop: "2"
-  chopBottom: ""
-  maxFontSize: ""
+  chopTop: '2'
+  chopBottom: ''
+  maxFontSize: ''
   centerText: never
   citationStyle: italic
   commonSymbolStyle: standard
   faceSymbol: null
   alias: null
-  flagLeft: ""
-  flagRight: ""
+  flagLeft: ''
+  flagRight: ''
   crownStyle: auto
   nyxStyle: auto
   vehicleStyle: auto
@@ -79,9 +70,12 @@ front:
   meldStyle: none
   otherFrameOptions:
     avoidCoveringDevoid: true
-  preText: ""
-  postText: ""
-notes: ""
+  preText: ''
+  postText: ''
+  designer: ''
+  footnote: ''
+  cardStamp: autodetect
+notes: ''
 tags:
   - non-mana-ward
   - exile-matters

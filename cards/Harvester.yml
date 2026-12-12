@@ -1,15 +1,12 @@
 front:
   template: magic/M15/Main
-  colors:
-    - char: u
-      name: blue
-      sources:
-        normal: true
   colorOverride: []
+  faceSymbol: null
   name: Harvester
   manaCost:
     __type: ManaCost
     symbols: 7U
+  alias: null
   artImage:
     __type: image
     width: 1400
@@ -20,19 +17,6 @@ front:
     yOffset: 34
   superType: Artifact Creature
   subType: Dreadnought
-  flagLeft: ""
-  flagRight: ""
-  power: "9"
-  toughness: "9"
-  showPT: true
-  rarity: uncommon
-  illustrator: Alejandro Mendez
-  autoCollectorNumber: UU11
-  collectorNumber: ""
-  setCode: ""
-  language: ""
-  legalText: ""
-  showFooterOverrides: false
   rulesText: |-
     Devoid (This card has no color.)
 
@@ -42,10 +26,23 @@ front:
 
     Whenever ~ blocks, it gains indestructible until end of turn.
   flavorText: null
-  chopTop: ""
-  chopBottom: ""
-  maxFontSize: "18.8"
-  centerText: never
+  watermark: null
+  flagLeft: ''
+  flagRight: ''
+  power: '9'
+  toughness: '9'
+  showPT: true
+  rarity: uncommon
+  illustrator: Alejandro Mendez
+  designer: ''
+  autoCollectorNumber: UU11
+  collectorNumber: ''
+  setCode: ''
+  language: ''
+  footnote: ''
+  legalText: ''
+  showFooterOverrides: false
+  cardStamp: autodetect
   frame: devoid
   artSize: auto
   crownStyle: auto
@@ -61,7 +58,15 @@ front:
   meldStyle: none
   otherFrameOptions:
     avoidCoveringDevoid: true
-notes: ""
+  borderColor: auto
+  symbolOrder: standard
+  chopTop: ''
+  chopBottom: ''
+  maxFontSize: '18.8'
+  centerText: never
+  citationStyle: italic
+  commonSymbolStyle: standard
+notes: ''
 tags:
   - triggered-ability
   - tapper
@@ -80,3 +85,5 @@ inheritedTags:
   - mill-opponent
   - mill-self
   - protects-self
+ignoredInspections:
+  - '["keyword-indestructible","front","rulesText",["Whenever ~ blocks, it gains indestructible until end of turn.",19,61,0,1]]'

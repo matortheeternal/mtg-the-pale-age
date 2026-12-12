@@ -1,16 +1,12 @@
 front:
   template: magic/M15/Main
-  colors:
-    - char: w
-      name: white
-      sources:
-        normal: true
   colorOverride: []
   faceSymbol: null
   name: Dune Priest
   manaCost:
     __type: ManaCost
     symbols: W
+  alias: null
   artImage:
     __type: image
     width: 1354
@@ -25,21 +21,24 @@ front:
     Devoid (This card has no color.)
 
     When ~ leaves the battlefield, draw a card, then discard a card.
-  flavorText: '"The dune priests are a fearsome lot. My friend got in a scuffle
-    with one awhile back. They broke both his arms."'
-  flagLeft: ""
-  flagRight: ""
-  power: "2"
-  toughness: "1"
+  flavorText: '"The dune priests are a fearsome lot. My friend got in a scuffle with one awhile back. They broke both his arms."'
+  watermark: null
+  flagLeft: ''
+  flagRight: ''
+  power: '2'
+  toughness: '1'
   showPT: true
   rarity: common
   illustrator: Matthew Cartwright
+  designer: ''
   autoCollectorNumber: CW01
-  collectorNumber: ""
-  setCode: ""
-  language: ""
-  legalText: ""
+  collectorNumber: ''
+  setCode: ''
+  language: ''
+  footnote: ''
+  legalText: ''
   showFooterOverrides: false
+  cardStamp: autodetect
   frame: devoid
   artSize: auto
   crownStyle: auto
@@ -55,12 +54,15 @@ front:
   meldStyle: none
   otherFrameOptions:
     avoidCoveringDevoid: true
-  chopTop: ""
-  chopBottom: ""
-  maxFontSize: ""
+  borderColor: auto
+  symbolOrder: standard
+  chopTop: ''
+  chopBottom: ''
+  maxFontSize: ''
   centerText: never
   citationStyle: italic
-notes: ""
+  commonSymbolStyle: standard
+notes: ''
 tags:
   - mill
   - mill-self
@@ -73,3 +75,6 @@ sequence: 97
 inheritedTags:
   - discard-outlet
   - draw
+ignoredInspections:
+  - '["loot","front","rulesText",["When ~ leaves the battlefield, draw a card, then discard a card.",31,64,0,1]]'
+  - '["discard-outlet","front","rulesText",["When ~ leaves the battlefield, draw a card, then discard a card.",31,64,0,1]]'

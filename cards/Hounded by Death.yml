@@ -1,19 +1,12 @@
 front:
   template: magic/M15/Main
-  colors:
-    - char: b
-      name: black
-      sources:
-        normal: true
-    - char: r
-      name: red
-      sources:
-        normal: true
   colorOverride: []
+  faceSymbol: null
   name: Hounded by Death
   manaCost:
     __type: ManaCost
     symbols: BR
+  alias: null
   artImage:
     __type: image
     width: 1920
@@ -24,26 +17,28 @@ front:
     yOffset: 521
   superType: Enchantment
   subType: Aura Curse
-  flagLeft: ""
-  flagRight: ""
-  power: ""
-  toughness: ""
-  showPT: false
-  rarity: uncommon
-  illustrator: Sebastian Cabrol
-  autoCollectorNumber: UZ12
-  collectorNumber: ""
-  setCode: ""
-  language: ""
-  legalText: ""
-  showFooterOverrides: false
-  faceSymbol: null
   rulesText: |-
     Enchant player
 
-    At the beginning enchanted player’s upkeep, they lose 1 life.
-  flavorText: '"My curse will follow you to the ends of the earth, wearing away at
-    your life force until you are naught but a corpse."'
+    At the beginning of your upkeep, enchanted player loses 1 life.
+  flavorText: '"My curse will follow you to the ends of the earth, wearing away at your life force until you are naught but a corpse."'
+  watermark: null
+  flagLeft: ''
+  flagRight: ''
+  power: ''
+  toughness: ''
+  showPT: false
+  rarity: uncommon
+  illustrator: Sebastian Cabrol
+  designer: ''
+  autoCollectorNumber: UZ12
+  collectorNumber: ''
+  setCode: ''
+  language: ''
+  footnote: ''
+  legalText: ''
+  showFooterOverrides: false
+  cardStamp: autodetect
   frame: auto
   artSize: auto
   crownStyle: auto
@@ -59,11 +54,15 @@ front:
   meldStyle: none
   otherFrameOptions:
     avoidCoveringDevoid: true
-  chopTop: ""
-  chopBottom: ""
-  maxFontSize: ""
+  borderColor: auto
+  symbolOrder: standard
+  chopTop: ''
+  chopBottom: ''
+  maxFontSize: ''
   centerText: never
-notes: ""
+  citationStyle: italic
+  commonSymbolStyle: standard
+notes: ''
 tags:
   - triggered-ability
   - opponent-loses-life

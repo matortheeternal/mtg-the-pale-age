@@ -1,15 +1,12 @@
 front:
   template: magic/M15/Main
-  colors:
-    - char: u
-      name: blue
-      sources:
-        normal: true
   colorOverride: []
+  faceSymbol: null
   name: Eternal Sleep
   manaCost:
     __type: ManaCost
     symbols: 1U
+  alias: null
   artImage:
     __type: image
     width: 1152
@@ -19,25 +16,26 @@ front:
     xOffset: 0
     yOffset: 345
   superType: Sorcery
-  subType: ""
-  flagLeft: ""
-  flagRight: ""
-  power: ""
-  toughness: ""
-  showPT: ""
+  subType: ''
+  rulesText: 'Tap target creature. Put two stun counters on it. Create an Ichor token. (It''s an artifact with "{T}: Add one mana of any color. Spend this mana only to activate abilities.")'
+  flavorText: null
+  watermark: null
+  flagLeft: ''
+  flagRight: ''
+  power: ''
+  toughness: ''
+  showPT: ''
   rarity: common
   illustrator: Vladimir Matyukhin
+  designer: ''
   autoCollectorNumber: CU13
-  collectorNumber: ""
-  setCode: ""
-  language: ""
-  legalText: ""
+  collectorNumber: ''
+  setCode: ''
+  language: ''
+  footnote: ''
+  legalText: ''
   showFooterOverrides: false
-  faceSymbol: null
-  rulesText: 'Tap target creature. Put two stun counters on it. Create an ichor
-    token. (It is an artifact with "{T}: Add one mana of any color. Spend this
-    mana only to activate abilities.")'
-  flavorText: null
+  cardStamp: autodetect
   frame: auto
   artSize: auto
   crownStyle: auto
@@ -53,11 +51,15 @@ front:
   meldStyle: none
   otherFrameOptions:
     avoidCoveringDevoid: true
-  chopTop: ""
-  chopBottom: ""
-  maxFontSize: ""
+  borderColor: auto
+  symbolOrder: standard
+  chopTop: ''
+  chopBottom: ''
+  maxFontSize: ''
   centerText: never
-notes: ""
+  citationStyle: italic
+  commonSymbolStyle: standard
+notes: ''
 tags:
   - removal
   - removal-creature

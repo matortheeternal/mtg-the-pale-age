@@ -1,15 +1,12 @@
 front:
   template: magic/M15/Main
-  colors:
-    - char: g
-      name: green
-      sources:
-        normal: true
   colorOverride: []
+  faceSymbol: null
   name: Falroth Ranger
   manaCost:
     __type: ManaCost
     symbols: 3GG
+  alias: null
   artImage:
     __type: image
     width: 1920
@@ -20,26 +17,28 @@ front:
     yOffset: 0
   superType: Creature
   subType: Human Shaman
-  flagLeft: ""
-  flagRight: ""
-  power: "2"
-  toughness: "1"
-  showPT: true
-  rarity: uncommon
-  illustrator: Xavier Leroux
-  autoCollectorNumber: UG09
-  collectorNumber: ""
-  setCode: ""
-  language: ""
-  legalText: ""
-  showFooterOverrides: false
-  faceSymbol: null
   rulesText: |-
     When ~ enters, create two 2/2 green Dinosaur creature tokens.
 
-    Mounts and dinosaurs you control have trample.
-  flavorText: She has learned through experience that raptors are much easier to
-    aim than they are to tame.
+    Mounts and Dinosaurs you control have trample.
+  flavorText: She has learned through experience that raptors are much easier to aim than they are to tame.
+  watermark: null
+  flagLeft: ''
+  flagRight: ''
+  power: '2'
+  toughness: '1'
+  showPT: true
+  rarity: uncommon
+  illustrator: Xavier Leroux
+  designer: ''
+  autoCollectorNumber: UG09
+  collectorNumber: ''
+  setCode: ''
+  language: ''
+  footnote: ''
+  legalText: ''
+  showFooterOverrides: false
+  cardStamp: autodetect
   frame: auto
   artSize: auto
   crownStyle: auto
@@ -55,11 +54,15 @@ front:
   meldStyle: none
   otherFrameOptions:
     avoidCoveringDevoid: true
-  chopTop: ""
-  chopBottom: ""
-  maxFontSize: ""
+  borderColor: auto
+  symbolOrder: standard
+  chopTop: ''
+  chopBottom: ''
+  maxFontSize: ''
   centerText: never
-notes: ""
+  citationStyle: italic
+  commonSymbolStyle: standard
+notes: ''
 tags:
   - triggered-ability
   - enters-in-company

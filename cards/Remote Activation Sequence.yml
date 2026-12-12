@@ -1,19 +1,12 @@
 front:
   template: magic/M15/Main
-  colors:
-    - char: w
-      name: white
-      sources:
-        normal: true
-    - char: r
-      name: red
-      sources:
-        normal: true
   colorOverride: []
+  faceSymbol: null
   name: Remote Activation Sequence
   manaCost:
     __type: ManaCost
     symbols: RW
+  alias: null
   artImage:
     __type: image
     width: 1440
@@ -23,28 +16,26 @@ front:
     xOffset: 0
     yOffset: 44
   superType: Instant
-  subType: ""
-  flagLeft: ""
-  flagRight: ""
-  power: ""
-  toughness: ""
-  showPT: ""
+  subType: ''
+  rulesText: Target Vehicle you control becomes crewed. Put a +1/+1 counter on it. It gains vigilance until end of turn.
+  flavorText: The signal pulsed from the man, invisible. In a distant valley, a great engine purred to life.
+  watermark: null
+  flagLeft: ''
+  flagRight: ''
+  power: ''
+  toughness: ''
+  showPT: ''
   rarity: uncommon
   illustrator: Nate Hill
+  designer: ''
   autoCollectorNumber: UZ13
-  collectorNumber: ""
-  setCode: ""
-  language: ""
-  legalText: ""
+  collectorNumber: ''
+  setCode: ''
+  language: ''
+  footnote: ''
+  legalText: ''
   showFooterOverrides: false
-  rulesText: Target vehicle you control becomes crewed. Put a +1/+1 counter on it.
-    It gains vigilance until end of turn.
-  flavorText: The signal pulsed from the man, invisible. In a distant valley, a
-    great engine purred to life.
-  chopTop: ""
-  chopBottom: ""
-  maxFontSize: ""
-  centerText: never
+  cardStamp: autodetect
   frame: auto
   artSize: auto
   crownStyle: auto
@@ -60,6 +51,14 @@ front:
   meldStyle: none
   otherFrameOptions:
     avoidCoveringDevoid: true
-notes: ""
+  borderColor: auto
+  symbolOrder: standard
+  chopTop: ''
+  chopBottom: ''
+  maxFontSize: ''
+  centerText: never
+  citationStyle: italic
+  commonSymbolStyle: standard
+notes: ''
 tags: []
 sequence: 272

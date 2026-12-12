@@ -1,16 +1,12 @@
 front:
   template: magic/M15/Main
-  colors:
-    - char: r
-      name: red
-      sources:
-        normal: true
   colorOverride: []
   faceSymbol: null
   name: Mountain Crusher
   manaCost:
     __type: ManaCost
     symbols: 2RR
+  alias: null
   artImage:
     __type: image
     width: 921
@@ -23,26 +19,29 @@ front:
   subType: Golem
   rulesText: |
     Devoid (This card has no color.)
-
     Trample
-    Whenever ~ enters or attacks, sacrifice an artifact or a mountain.
+    Whenever ~ enters or attacks, sacrifice an artifact or a Mountain.
   flavorText: |-
     "They call it the mountain crusher."
     "A little on the nose isn't it?"
     "I'd worry more about the feet."
-  flagLeft: ""
-  flagRight: ""
-  power: "6"
-  toughness: "6"
+  watermark: null
+  flagLeft: ''
+  flagRight: ''
+  power: '6'
+  toughness: '6'
   showPT: true
   rarity: common
   illustrator: Anthony Nuegarede
+  designer: ''
   autoCollectorNumber: CR07
-  collectorNumber: ""
-  setCode: ""
-  language: ""
-  legalText: ""
+  collectorNumber: ''
+  setCode: ''
+  language: ''
+  footnote: ''
+  legalText: ''
   showFooterOverrides: false
+  cardStamp: autodetect
   frame: devoid
   artSize: auto
   crownStyle: auto
@@ -58,12 +57,15 @@ front:
   meldStyle: none
   otherFrameOptions:
     avoidCoveringDevoid: true
-  chopTop: ""
-  chopBottom: ""
-  maxFontSize: ""
+  borderColor: auto
+  symbolOrder: standard
+  chopTop: ''
+  chopBottom: ''
+  maxFontSize: ''
   centerText: never
   citationStyle: italic
-notes: ""
+  commonSymbolStyle: standard
+notes: ''
 tags:
   - sacrifice-outlet
   - sacrifice-outlet-land

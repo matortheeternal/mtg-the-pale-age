@@ -1,19 +1,12 @@
 front:
   template: magic/M15/Main
-  colors:
-    - char: u
-      name: blue
-      sources:
-        normal: true
-    - char: r
-      name: red
-      sources:
-        normal: true
   colorOverride: []
+  faceSymbol: null
   name: Pyzzix, the Absurd
   manaCost:
     __type: ManaCost
     symbols: 3URR
+  alias: null
   artImage:
     __type: image
     width: 1920
@@ -24,34 +17,32 @@ front:
     yOffset: 222
   superType: Legendary Creature
   subType: Dragon
-  flagLeft: ""
-  flagRight: ""
-  power: "3"
-  toughness: "3"
+  rulesText: |-
+    Devoid (This card has no color.)
+
+    Ward {3}
+
+    Flying, haste
+
+    Whenever @ attacks, choose three permanents defending player controls.  You may pay {U}{U}. If you do, return one of those permanents at random to its owner's hand. You may pay {R}{R}. If you do, destroy one of those permanents at random.
+  flavorText: null
+  watermark: null
+  flagLeft: ''
+  flagRight: ''
+  power: '3'
+  toughness: '3'
   showPT: true
   rarity: mythic
   illustrator: A. Shipwright
+  designer: ''
   autoCollectorNumber: MZ03
-  collectorNumber: ""
-  setCode: ""
-  language: ""
-  legalText: ""
+  collectorNumber: ''
+  setCode: ''
+  language: ''
+  footnote: ''
+  legalText: ''
   showFooterOverrides: false
-  rulesText: >-
-    Devoid (This card has no color.)
-
-
-    Ward {3}, flying, haste
-
-
-    Whenever @ attacks, destroy three random permanents defending player
-    controls.
-  flavorText: "No one believed the drawing left by a little kid, the sole survivor
-    of the city. "
-  chopTop: ""
-  chopBottom: ""
-  maxFontSize: ""
-  centerText: never
+  cardStamp: autodetect
   frame: devoid
   artSize: auto
   crownStyle: auto
@@ -67,13 +58,27 @@ front:
   meldStyle: none
   otherFrameOptions:
     avoidCoveringDevoid: true
-notes: ""
+  borderColor: auto
+  symbolOrder: standard
+  chopTop: ''
+  chopBottom: ''
+  maxFontSize: ''
+  centerText: never
+  citationStyle: italic
+  commonSymbolStyle: standard
+notes: ''
 tags:
-  - evasion
   - attacking-matters-self
   - attack-trigger
-  - protects-self
   - triggered-ability
+  - protects-self
+  - evasion
+  - removal-artifact
+  - removal-creature
+  - removal-destroy
+  - removal-enchantment
+  - removal-planeswalker
+  - repeatable-removal
 sequence: 264
 inheritedTags:
   - triggered-ability

@@ -1,15 +1,12 @@
 front:
   template: magic/M15/Main
-  colors:
-    - char: w
-      name: white
-      sources:
-        normal: true
   colorOverride: []
+  faceSymbol: null
   name: Airship Workshop
   manaCost:
     __type: ManaCost
-    symbols: ""
+    symbols: ''
+  alias: null
   artImage:
     __type: image
     width: 3732
@@ -19,34 +16,31 @@ front:
     xOffset: 379
     yOffset: 0
   superType: Land
-  subType: ""
-  flagLeft: ""
-  flagRight: ""
-  power: ""
-  toughness: ""
-  showPT: ""
-  rarity: rare
-  illustrator: Georgi Karadenizov
-  autoCollectorNumber: RL01
-  collectorNumber: ""
-  setCode: ""
-  language: ""
-  legalText: ""
-  showFooterOverrides: false
-  rulesText: >-
+  subType: ''
+  rulesText: |-
     ~ enters tapped.
-
 
     {T}: Add {W}.
 
-
-    {3}{W}, {T}, Sacrifice ~: Return target vehicle card from your graveyard to
-    the battlefield. That vehicle becomes crewed.
+    {3}{W}, {T}, Sacrifice ~: Return target Vehicle card from your graveyard to the battlefield. That Vehicle becomes crewed.
   flavorText: null
-  chopTop: ""
-  chopBottom: ""
-  maxFontSize: ""
-  centerText: never
+  watermark: null
+  flagLeft: ''
+  flagRight: ''
+  power: ''
+  toughness: ''
+  showPT: ''
+  rarity: rare
+  illustrator: Georgi Karadenizov
+  designer: ''
+  autoCollectorNumber: RL01
+  collectorNumber: ''
+  setCode: ''
+  language: ''
+  footnote: ''
+  legalText: ''
+  showFooterOverrides: false
+  cardStamp: autodetect
   frame: auto
   artSize: auto
   crownStyle: auto
@@ -62,7 +56,15 @@ front:
   meldStyle: none
   otherFrameOptions:
     avoidCoveringDevoid: true
-notes: ""
+  borderColor: auto
+  symbolOrder: standard
+  chopTop: ''
+  chopBottom: ''
+  maxFontSize: ''
+  centerText: never
+  citationStyle: italic
+  commonSymbolStyle: standard
+notes: ''
 tags:
   - sacrifice-self
   - recursion

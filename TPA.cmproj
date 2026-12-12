@@ -1,15 +1,13 @@
 game: magic
-version: 1
-defaultBackImage: games/magic/assets/back.png
 pack:
   - label: Common
-    count: "10"
+    count: '10'
     pool:
       - expression: r:c -t:emblem -t:token -t:land
         weight: 1
     collation: runs
   - label: Uncommon
-    count: "4"
+    count: '4'
     pool:
       - expression: r:u -t:emblem -t:token -t:land
         weight: 1
@@ -18,7 +16,7 @@ pack:
     count: 1
     pool:
       - expression: r:r -t:emblem -t:token -t:land
-        weight: "2"
+        weight: '2'
       - expression: r:m -t:emblem -t:token -t:land
         weight: 1
     collation: sheet
@@ -26,40 +24,58 @@ pack:
     count: 1
     pool:
       - expression: r:c t:land -t:token -t:basic
-        weight: "13"
+        weight: '13'
       - expression: r:u t:land -t:token -t:basic
-        weight: "6"
+        weight: '6'
       - expression: r:r t:land -t:token -t:basic
-        weight: "2"
+        weight: '2'
       - expression: r:Special
         weight: 1
     collation: sheet
 title: The Pale Age
-author: ""
-description: The Pale Age tells the story of a plane wrought by disaster and
-  drained of color.
-illustrator: ""
-legalText: ""
+author: ''
+description: The Pale Age tells the story of a plane wrought by disaster and drained of color.
+illustrator: ''
+legalText: ''
 setCode: TPA
 language: EN
 collectorNumberFormat: cardCodes
 rarityOrder: after
+designer: ''
+footnote: ''
+defaultStamp: standard
+stampBehavior: none
+commonReminderPolicy: nonEvergreen
+rareReminderPolicy: set
+defaultBorderColor: black
+cardTextColor: grey
+version: 2
 export:
   CardImagesExporter:
     imageType: jpg
-    quality: "0.92"
-    scale: "2"
-    bleed: "0"
+    quality: '0.92'
+    scale: '2'
+    bleed: '0'
   TTSExporter:
     basePath: https://cdn.jsdelivr.net/gh/matortheeternal/mtg-the-pale-age@master/dist/images
     ttsBasePath: https://cdn.jsdelivr.net/gh/matortheeternal/mtg-the-pale-age@master/dist/tts
   WebExporter:
-    Test: ""
-    test: ""
+    Test: ''
+    test: ''
     baseUrl: https://raw.githubusercontent.com/matortheeternal/mtg-the-pale-age/refs/heads/master/
   TTSSpawnerExporter:
     basePath: https://raw.githubusercontent.com/matortheeternal/mtg-the-pale-age/refs/heads/master/
     ttsBasePath: https://raw.githubusercontent.com/matortheeternal/mtg-the-pale-age/refs/heads/master/dist/tts
+  StatisticsExporter: {}
+  PrintPdfExporter:
+    pageSize: letter
+    gap: '1'
+    bleedStyle: stretch
+    cropMarks: show
+    printBacks: 'no'
+  DraftmancerExporter:
+    baseUrl: https://raw.githubusercontent.com/matortheeternal/mtg-the-pale-age/refs/heads/master/dist/
+    withReplacement: withReplacement
 skeleton:
   White:
     mythic: []
@@ -104,30 +120,19 @@ skeleton:
 imageExportPath: dist/images/
 customKeywords:
   - name: Transfuse
-    reminder: Whenever another creature enters, you may move a counter from this
-      creature onto it.
+    reminder: A creature with transfuse has "Whenever another creature enters, you may move a counter from this creature onto it."
     reminders:
-      - Whenever another creature enters, you may move a counter from this
-        creature onto it.
-      - Whenever another creature enters, you may move a counter from this
-        enchantment onto it.
-      - Whenever another creature enters, you may move a counter from this
-        artifact onto it.
-      - A creature with transfuse has "Whenever another creature enters, you may
-        move a counter from this creature onto it."
+      - A creature with transfuse has "Whenever another creature enters, you may move a counter from this creature onto it."
+      - Whenever another creature enters, you may move a counter from this {self} onto it.
     reminderTypes:
-      Whenever another creature enters, you may move a counter from this creature onto it.: static
-      Whenever another creature enters, you may move a counter from this enchantment onto it.: static
-      Whenever another creature enters, you may move a counter from this artifact onto it.: static
+      Whenever another creature enters, you may move a counter from this {self} onto it.: static
       A creature with transfuse has "Whenever another creature enters, you may move a counter from this creature onto it.": anthem
     tiers:
       U: primary
       G: primary
       B: tertiary
   - name: Consume
-    reminder: As this enters, you may sacrifice any number of creatures and/or
-      tokens. Put a +1/+1 counter on this for each sacrificed and each counter
-      they had.
+    reminder: As this enters, you may sacrifice any number of creatures and/or tokens. Put a +1/+1 counter on this for each sacrificed and each counter they had.
     reminderTypes:
       As this enters, you may sacrifice any number of creatures and/or tokens. Put a +1/+1 counter on this for each sacrificed and each counter they had.: static
     tiers:
@@ -144,15 +149,65 @@ customKeywords:
     tiers:
       U: primary
   - name: Legendary crew
-    reminder: "Tap any number of legendary creatures you control with total power
-      {parameter} or more: This Vehicle becomes an artifact creature until end
-      of turn."
+    reminder: 'Tap any number of legendary creatures you control with total power {number} or more: This Vehicle becomes an artifact creature until end of turn.'
     reminderTypes:
-      "Tap any number of legendary creatures you control with total power {parameter} or more: This Vehicle becomes an artifact creature until end of turn.": static
-customKeywordActions: []
+      'Tap any number of legendary creatures you control with total power {number} or more: This Vehicle becomes an artifact creature until end of turn.': static
+customKeywordActions:
+  - name: Suppress
+    reminder: To {keyword}, look at the top {number} cards of target player's library and choose one. Put that card on top of their library and the rest into their graveyard.
+    tiers:
+      B: primary
+      U: primary
+  - name: Archive
+    reminderTypes:
+      Exile a noncreature card from your graveyard. You may play it on a later turn. If it would be put into a graveyard, exile it instead.: standalone
+      To archive, exile a noncreature card from your graveyard. You may play it on a later turn. If it would be put into a graveyard, exile it instead.: inline
+    reminder: Exile a noncreature card from your graveyard. You may play it on a later turn. If it would be put into a graveyard, exile it instead.
+    reminders:
+      - Exile a noncreature card from your graveyard. You may play it on a later turn. If it would be put into a graveyard, exile it instead.
+      - To archive, exile a noncreature card from your graveyard. You may play it on a later turn. If it would be put into a graveyard, exile it instead.
+    tiers:
+      U: primary
+      W: primary
 inspectionOverrides:
   keyword-devoid:
     tiers:
       W: secondary
-  unrecognized-text:
+  off-color-activation:
     disabled: true
+customTokens:
+  - name: Ichor
+    reminderForms:
+      'It''s an artifact with "{T}: Add one mana of any color. Spend this mana only to activate abilities."': singular
+      'They are artifacts with "{T}: Add one mana of any color. Spend this mana only to activate abilities."': singular
+    reminder: 'It''s an artifact with "{T}: Add one mana of any color. Spend this mana only to activate abilities."'
+    reminders:
+      - 'It''s an artifact with "{T}: Add one mana of any color. Spend this mana only to activate abilities."'
+      - 'They are artifacts with "{T}: Add one mana of any color. Spend this mana only to activate abilities."'
+    tiers:
+      U: primary
+      R: secondary
+    linkedCard: Ichor
+  - name: Morsel
+    reminderForms:
+      It's an artifact with "When you sacrifice this token, gain 1 life.": singular
+    reminder: It's an artifact with "When you sacrifice this token, gain 1 life."
+    reminders:
+      - It's an artifact with "When you sacrifice this token, gain 1 life."
+      - They are artifacts with "When you sacrifice this token, gain 1 life."
+    tiers:
+      B: tertiary
+      G: primary
+    linkedCard: Morsel
+customAbilityWords:
+  - name: Trailblaze
+    reminder: ''
+    tiers:
+      R: secondary
+      W: primary
+  - name: Swarm
+    reminder: ''
+    tiers:
+      W: secondary
+      G: primary
+customBatchTerms: []

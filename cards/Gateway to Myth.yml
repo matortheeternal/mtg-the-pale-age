@@ -1,15 +1,12 @@
 front:
   template: magic/M15/Main
-  colors:
-    - char: g
-      name: green
-      sources:
-        normal: true
   colorOverride: []
+  faceSymbol: null
   name: Gateway to Myth
   manaCost:
     __type: ManaCost
     symbols: 2GG
+  alias: null
   artImage:
     __type: image
     width: 1920
@@ -19,24 +16,26 @@ front:
     xOffset: 100
     yOffset: 162
   superType: Enchantment
-  subType: ""
-  flagLeft: ""
-  flagRight: ""
-  power: ""
-  toughness: ""
-  showPT: ""
+  subType: ''
+  rulesText: '{0}: Put a creature card from your hand onto the battlefield tapped. Any player may activate this ability. Activate only as a sorcery and only once each turn.'
+  flavorText: When the faerie rings opened, all manner of madness stepped out.
+  watermark: null
+  flagLeft: ''
+  flagRight: ''
+  power: ''
+  toughness: ''
+  showPT: ''
   rarity: rare
   illustrator: A. Shipwright
+  designer: ''
   autoCollectorNumber: RG09
-  collectorNumber: ""
-  setCode: ""
-  language: ""
-  legalText: ""
+  collectorNumber: ''
+  setCode: ''
+  language: ''
+  footnote: ''
+  legalText: ''
   showFooterOverrides: false
-  faceSymbol: null
-  rulesText: Once during each player's turn, that player may put a creature card
-    from their hand onto the battlefield tapped.
-  flavorText: When the faerie rings opened, all manner of madness stepped out.
+  cardStamp: autodetect
   frame: auto
   artSize: auto
   crownStyle: auto
@@ -52,10 +51,14 @@ front:
   meldStyle: none
   otherFrameOptions:
     avoidCoveringDevoid: true
-  chopTop: ""
-  chopBottom: ""
-  maxFontSize: ""
+  borderColor: auto
+  symbolOrder: standard
+  chopTop: ''
+  chopBottom: ''
+  maxFontSize: ''
   centerText: never
-notes: ""
+  citationStyle: italic
+  commonSymbolStyle: standard
+notes: ''
 tags: []
 sequence: 138

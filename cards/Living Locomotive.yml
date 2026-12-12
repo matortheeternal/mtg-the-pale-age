@@ -1,10 +1,5 @@
 front:
   template: magic/M15/Main
-  colors:
-    - char: r
-      name: red
-      sources:
-        normal: true
   colorOverride: []
   name: Living Locomotive
   manaCost:
@@ -20,33 +15,29 @@ front:
     yOffset: 157
   superType: Artifact
   subType: Vehicle
-  flagLeft: ""
-  flagRight: ""
-  power: "3"
-  toughness: "4"
+  flagLeft: ''
+  flagRight: ''
+  power: '3'
+  toughness: '4'
   showPT: true
   rarity: uncommon
   illustrator: Andreas Nagel
   autoCollectorNumber: UR12
-  collectorNumber: ""
-  setCode: ""
-  language: ""
-  legalText: ""
+  collectorNumber: ''
+  setCode: ''
+  language: ''
+  legalText: ''
   showFooterOverrides: false
-  rulesText: >-
-    When ~ enters, create an Ichor token. (It is an artifact with "{T}: Add one
-    mana of any color. Spend this mana only to activate abilities.")
-
+  rulesText: |-
+    When ~ enters, create an Ichor token. (It's an artifact with "{T}: Add one mana of any color. Spend this mana only to activate abilities.")
 
     {R}{R}{R}: ~ becomes crewed.
 
-
-    Crew 3 (Tap any number of creatures you control with total power 3 or more:
-    This Vehicle becomes an artifact creature until end of turn.)
+    Crew 3 (Tap any number of creatures you control with total power 3 or more: This Vehicle becomes an artifact creature until end of turn.)
   flavorText: null
-  chopTop: ""
-  chopBottom: ""
-  maxFontSize: ""
+  chopTop: ''
+  chopBottom: ''
+  maxFontSize: ''
   centerText: never
   frame: auto
   artSize: auto
@@ -63,7 +54,7 @@ front:
   meldStyle: none
   otherFrameOptions:
     avoidCoveringDevoid: true
-notes: ""
+notes: ''
 tags:
   - mana-rock
   - restricted-mana

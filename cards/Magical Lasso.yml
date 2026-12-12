@@ -1,19 +1,12 @@
 front:
   template: magic/M15/Main
-  colors:
-    - char: w
-      name: white
-      sources:
-        normal: true
-    - char: u
-      name: blue
-      sources:
-        normal: true
   colorOverride: []
+  faceSymbol: null
   name: Magical Lasso
   manaCost:
     __type: ManaCost
     symbols: WU
+  alias: null
   artImage:
     __type: image
     width: 1920
@@ -23,35 +16,32 @@ front:
     xOffset: 209
     yOffset: 93
   superType: Instant
-  subType: ""
-  flagLeft: ""
-  flagRight: ""
-  power: ""
-  toughness: ""
-  showPT: ""
-  rarity: rare
-  illustrator: A. Shipwright
-  autoCollectorNumber: RZ19
-  collectorNumber: ""
-  setCode: ""
-  language: ""
-  legalText: ""
-  showFooterOverrides: false
-  faceSymbol: null
-  rulesText: >-
+  subType: ''
+  rulesText: |-
     Escalate {2} (Pay this cost for each mode chosen beyond the first.)
 
-
     Choose one or more —
-
-    - Attach target equipment or aura to target creature you control.
-
+    - Attach target Equipment or Aura to target creature you control.
     - Tap target permanent and put a stun counter on it.
-
-    - Archive a noncreature card. (Exile a noncreature card from your graveyard.
-    You may play it on a later turn. If it would be put into a graveyard, exile
-    it instead.)
+    - Archive a noncreature card. (Exile a noncreature card from your graveyard. You may play it on a later turn. If it would be put into a graveyard, exile it instead.)
   flavorText: null
+  watermark: null
+  flagLeft: ''
+  flagRight: ''
+  power: ''
+  toughness: ''
+  showPT: ''
+  rarity: rare
+  illustrator: A. Shipwright
+  designer: ''
+  autoCollectorNumber: RZ19
+  collectorNumber: ''
+  setCode: ''
+  language: ''
+  footnote: ''
+  legalText: ''
+  showFooterOverrides: false
+  cardStamp: autodetect
   frame: auto
   artSize: auto
   crownStyle: auto
@@ -67,11 +57,15 @@ front:
   meldStyle: none
   otherFrameOptions:
     avoidCoveringDevoid: true
-  chopTop: ""
-  chopBottom: ""
-  maxFontSize: ""
+  borderColor: auto
+  symbolOrder: standard
+  chopTop: ''
+  chopBottom: ''
+  maxFontSize: ''
   centerText: never
-notes: ""
+  citationStyle: italic
+  commonSymbolStyle: standard
+notes: ''
 tags:
   - additional-cost
   - modal

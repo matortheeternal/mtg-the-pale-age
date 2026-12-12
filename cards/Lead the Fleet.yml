@@ -1,15 +1,12 @@
 front:
   template: magic/M15/Main
-  colors:
-    - char: r
-      name: red
-      sources:
-        normal: true
   colorOverride: []
+  faceSymbol: null
   name: Lead the Fleet
   manaCost:
     __type: ManaCost
     symbols: 3R
+  alias: null
   artImage:
     __type: image
     width: 1165
@@ -19,31 +16,29 @@ front:
     xOffset: 60
     yOffset: 173
   superType: Sorcery
-  subType: ""
-  flagLeft: ""
-  flagRight: ""
-  power: ""
-  toughness: ""
-  showPT: ""
-  rarity: uncommon
-  illustrator: Grandville
-  autoCollectorNumber: UR15
-  collectorNumber: ""
-  setCode: ""
-  language: ""
-  legalText: ""
-  showFooterOverrides: false
-  rulesText: >-
+  subType: ''
+  rulesText: |-
     Create a 4/4 colorless Giant creature token.
 
-
-    Creatures you control can saddle mounts and crew vehicles as though their
-    power were 4 greater until end of turn.
+    Creatures you control can saddle Mounts and crew Vehicles as though their power were 4 greater until end of turn.
   flavorText: null
-  chopTop: ""
-  chopBottom: ""
-  maxFontSize: ""
-  centerText: never
+  watermark: null
+  flagLeft: ''
+  flagRight: ''
+  power: ''
+  toughness: ''
+  showPT: ''
+  rarity: uncommon
+  illustrator: Grandville
+  designer: ''
+  autoCollectorNumber: UR15
+  collectorNumber: ''
+  setCode: ''
+  language: ''
+  footnote: ''
+  legalText: ''
+  showFooterOverrides: false
+  cardStamp: autodetect
   frame: auto
   artSize: auto
   crownStyle: auto
@@ -59,6 +54,14 @@ front:
   meldStyle: none
   otherFrameOptions:
     avoidCoveringDevoid: true
-notes: ""
+  borderColor: auto
+  symbolOrder: standard
+  chopTop: ''
+  chopBottom: ''
+  maxFontSize: ''
+  centerText: never
+  citationStyle: italic
+  commonSymbolStyle: standard
+notes: ''
 tags: []
 sequence: 192

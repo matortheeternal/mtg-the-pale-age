@@ -1,15 +1,12 @@
 front:
   template: magic/M15/Main
-  colors:
-    - char: b
-      name: black
-      sources:
-        normal: true
   colorOverride: []
+  faceSymbol: null
   name: Terror Injector
   manaCost:
     __type: ManaCost
     symbols: B
+  alias: null
   artImage:
     __type: image
     width: 1080
@@ -20,28 +17,28 @@ front:
     yOffset: 20
   superType: Creature
   subType: Nightmare
-  flagLeft: ""
-  flagRight: ""
-  power: "2"
-  toughness: "1"
+  rulesText: |
+    ~ can't block.
+
+    Discard a card: ~ gains first strike and deathtouch until end of turn. Activate only as a sorcery.
+  flavorText: It dragged its misshapen limbs across his docile body, then sank a needle deep into his mind.
+  watermark: null
+  flagLeft: ''
+  flagRight: ''
+  power: '2'
+  toughness: '1'
   showPT: true
   rarity: uncommon
   illustrator: Samuel Araya
+  designer: ''
   autoCollectorNumber: UB02
-  collectorNumber: ""
-  setCode: ""
-  language: ""
-  legalText: ""
+  collectorNumber: ''
+  setCode: ''
+  language: ''
+  footnote: ''
+  legalText: ''
   showFooterOverrides: false
-  faceSymbol: null
-  rulesText: >
-    ~ can't block.
-
-
-    Discard a card: ~ gains first strike and deathtouch until end of turn.
-    Activate only as a sorcery.
-  flavorText: It dragged its misshapen limbs across his docile body, then sank a
-    needle deep into his mind.
+  cardStamp: autodetect
   frame: auto
   artSize: auto
   crownStyle: auto
@@ -57,11 +54,15 @@ front:
   meldStyle: none
   otherFrameOptions:
     avoidCoveringDevoid: true
-  chopTop: ""
-  chopBottom: ""
-  maxFontSize: ""
+  borderColor: auto
+  symbolOrder: standard
+  chopTop: ''
+  chopBottom: ''
+  maxFontSize: ''
   centerText: never
-notes: ""
+  citationStyle: italic
+  commonSymbolStyle: standard
+notes: ''
 tags:
   - discard-outlet
   - gains-menace
@@ -72,3 +73,5 @@ tags:
   - gains-deathtouch
   - hellbending
 sequence: 324
+ignoredInspections:
+  - '["keyword-first-strike","front","rulesText",["Discard a card: ~ gains first strike and deathtouch until end of turn. Activate only as a sorcery.",16,70,0,1]]'

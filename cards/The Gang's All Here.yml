@@ -1,19 +1,12 @@
 front:
   template: magic/M15/Main
-  colors:
-    - char: w
-      name: white
-      sources:
-        normal: true
-    - char: r
-      name: red
-      sources:
-        normal: true
   colorOverride: []
+  faceSymbol: null
   name: The Gang's All Here
   manaCost:
     __type: ManaCost
     symbols: 4RW
+  alias: null
   artImage:
     __type: image
     width: 720
@@ -23,24 +16,26 @@ front:
     xOffset: 0
     yOffset: 79
   superType: Instant
-  subType: ""
-  flagLeft: ""
-  flagRight: ""
-  power: ""
-  toughness: ""
-  showPT: ""
+  subType: ''
+  rulesText: Vehicles you control become crewed and Mounts you control become saddled. Creatures you control get +1/+0 and gain trample until end of turn.
+  flavorText: Boom! Bang! Crash! The manic menagerie arrives, in a flash.
+  watermark: null
+  flagLeft: ''
+  flagRight: ''
+  power: ''
+  toughness: ''
+  showPT: ''
   rarity: common
   illustrator: Kim Jung Gi
+  designer: ''
   autoCollectorNumber: CZ20
-  collectorNumber: ""
-  setCode: ""
-  language: ""
-  legalText: ""
+  collectorNumber: ''
+  setCode: ''
+  language: ''
+  footnote: ''
+  legalText: ''
   showFooterOverrides: false
-  faceSymbol: null
-  rulesText: Vehicles you control become crewed and mounts you control become
-    saddled. Creatures you control get +1/+0 and gain trample until end of turn.
-  flavorText: Boom! Bang! Crash! The manic menagerie arrives, in a flash.
+  cardStamp: autodetect
   frame: auto
   artSize: auto
   crownStyle: auto
@@ -56,11 +51,15 @@ front:
   meldStyle: none
   otherFrameOptions:
     avoidCoveringDevoid: true
-  chopTop: "1"
-  chopBottom: ""
-  maxFontSize: ""
+  borderColor: auto
+  symbolOrder: standard
+  chopTop: '1'
+  chopBottom: ''
+  maxFontSize: ''
   centerText: never
-notes: ""
+  citationStyle: italic
+  commonSymbolStyle: standard
+notes: ''
 tags:
   - combat-trick
   - overrun
